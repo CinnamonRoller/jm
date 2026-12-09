@@ -125,3 +125,31 @@ python3 scripts/jm_convert.py                # pdftotext -bbox-layout -> Markdow
 
 Requires poppler (`pdftotext`, `pdfinfo`) and `scripts/requirements.txt`. PDFs are verified (header,
 `%%EOF`, `pdfinfo`, size) before conversion; downloads are streamed with HTTP Range resume.
+
+## Structure and cross-reference analysis (`scripts/jm_structure.py`, `jm_refs.py`, `jm_check.py`, `jm_lean.py`)
+
+An experimental layer on top of the Markdown, in the spirit of
+[lean-canadian-law](https://github.com/richardsondx/lean-canadian-law): it indexes sections, extracts
+cross-references, resolves them, and reports references that point at sections not found.
+
+```
+python3 scripts/jm_structure.py   # section index per Act            -> analysis/structure.json
+python3 scripts/jm_refs.py        # extract + resolve references      -> analysis/refs.json
+python3 scripts/jm_check.py       # grade results, write reports      -> analysis/*.csv, analysis/findings.md
+python3 scripts/jm_lean.py        # Lean 4 data + kernel-checked counts for pilot Acts -> lean/
+python3 -I -m unittest discover -s tests
+```
+
+Read the results with these limits in mind:
+
+- The input is publisher OCR. Section markers are often damaged, so a "missing" section is usually a
+  conversion gap, not a drafting error. `analysis/parse_quality.csv` gives each Act's recovered share of
+  section numbers; the Companies Act text, for example, starts at section 34.
+- Findings are graded A/B/C (see `analysis/findings.md`); only grade A (well-recovered Act, number in range)
+  is worth a manual look first. All are candidates, not confirmed errors.
+- The 68 gap statutes are not in the corpus, so references into them are unchecked. Subsidiary legislation,
+  amending Acts and repealed Acts are not in the corpus, so the version layer is limited to the operational
+  and last-amendment dates in `analysis/versions.csv`.
+- Lean files check claims about the generated data (counts and the exact list of unresolved references),
+  not whether the data matches the statute. Section keys are `number * 20000 + base-27 suffix`.
+- Only same-Act and named-Act section references are read; paragraphs, schedules and regulations are not.

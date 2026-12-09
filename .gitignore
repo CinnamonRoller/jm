@@ -1,2 +1,5 @@
 __pycache__/
 *.pyc
+analysis/structure.json
+analysis/refs.json
+lean/.lake/
