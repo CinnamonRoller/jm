@@ -137,6 +137,7 @@ python3 scripts/jm_structure.py   # section index per Act            -> analysis
 python3 scripts/jm_refs.py        # extract + resolve references      -> analysis/refs.json
 python3 scripts/jm_check.py       # grade results, write reports      -> analysis/*.csv, analysis/findings.md
 python3 scripts/jm_lean.py        # Lean 4 data + kernel-checked counts for pilot Acts -> lean/
+# then:  cd lean && lake build   (Lean 4.23.0; verified to build for all three pilot Acts, no `sorry`)
 python3 -I -m unittest discover -s tests
 ```
 

@@ -47,6 +47,7 @@ def main():
                  f"   {a['title']}: {len(keys)} section keys, {len(pairs)} distinct internal references,",
                  f"   {len(dangling)} pointing at a section key not found. Parse coverage {a['coverage']}. -/",
                  f"namespace JamaicaLaw.{mod}", "",
+                 "set_option maxRecDepth 100000", "",
                  "def sections : List Nat := [" + ", ".join(map(str, keys)) + "]", "",
                  "def refs : List (Nat × Nat) := [" + ", ".join(f"({s}, {t})" for s, t in pairs) + "]", "",
                  "def dangling : List (Nat × Nat) := refs.filter (fun r => !(sections.contains r.2))", "",
