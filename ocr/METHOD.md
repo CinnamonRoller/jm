@@ -27,7 +27,7 @@ The text is a model's reading of an image. It is **not** verified against the pr
 
 - **No measured accuracy.** Treat numbers (fees, penalties, dates, section references) as candidates to verify against the PDF before relying on them.
 - **Cropped scans.** Where a scan cuts off the page edge the agent wrote `[illegible]` (41 occurrences in 6 Acts: 30 in the Law Reform (Zones of Special Operations ...) Act, 6 in the Nuclear Safety Act, 2 in the Corr. for Customs Act, 1 each in Disaster Risk Management, Security Interests in Personal Property and Wills) and kept the rest of the word.
-- **Banking Services Act:** the source PDF lacks printed pages 94 and 95, so that text is absent from the PDF itself.
+- **Banking Services Act:** the source PDF lacks printed pages 94 and 95 (the numbering jumps 93 to 96; cause unknown). The missing text (rest of s.95(2)-(3), Part XIX heading, ss.96-97, s.98(1)-(3)) was restored from the Financial Services Commission's copy of the Act as passed in 2014, a different edition from the 2019 revised one in the MoJ file, and is marked `[RESTORED TEXT ...]` in the chapter. Other PDFs were not checked for dropped pages.
 - **Tables** (tariff schedules, sanctions lists, heritage schedules) are flattened to ` | ` rows and may have misaligned cells. One agent caught and fixed misaligned rows in the National Heroes Act schedule; others may remain.
 - **Printed typos are kept on purpose** (for example "Montepelier", "Willian Gale", "sch" in NCC Act s.23G(1)).
 - Italics and side-note placement follow the model's judgement.

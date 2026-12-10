@@ -2481,7 +2481,64 @@ that external auditor shall, forthwith, give written notice to the Supervisor ac
 
 (b) a resolution has been passed at a general meeting of the licensee providing that the external auditor shall
 
-from the external auditors of the societies concerned, on any aspect of the statement made under subsection (2).
+[RESTORED TEXT: printed pages 94 and 95 are missing from the scanned MoJ PDF (laws.moj.gov.jm). The text between this marker and the next was transcribed from the Financial Services Commission copy of the Banking Services Act, 2014 (the Act as passed, not the 2019 revised edition; its printed pp. 83-84), https://www.fscjamaica.org/wp-content/uploads/2026/03/25a-Banking-Services-Act-2014.pdf. Wording may differ slightly from the revised edition.]
+
+[s.95(2)(b) continues:] not be appointed,
+
+the licensee shall notify the Supervisor accordingly and shall state the reasons for the intention to terminate or for the passage of the resolution in the notification.
+
+(3) An external auditor or licensee who fails to comply with subsection (1) or (2) commits an offence.
+
+PART XIX. Amalgamation and Transfer
+
+Amalgamation of Building Societies
+
+Societies may unite.
+96.—(1) Two or more building societies may, with the prior approval of the Supervisory Committee, unite and become one society, with or without any dissolution or division of the funds of such societies, if—
+
+(a) the terms of the union are approved by a special resolution of each of the societies; or
+
+(b) the union is approved by the Supervisory Committee under section 98(5).
+
+(2) Notice of any union of building societies shall be recorded in the Island Record Office.
+
+(3) A union between building societies shall not have effect unless notice of the union has been sent to the Island Record Office and the union is approved by the Supervisory Committee under section 98(5).
+
+Society may transfer its engagement to another society.
+97.—(1) Subject to the prior approval of the Supervisory Committee, a building society may, by special resolution, transfer its engagements to another building society which undertakes to fulfil those engagements.
+
+(2) A building society may undertake to fulfil the engagements of another building society—
+
+(a) by special resolution; or
+
+(b) by resolution of a general meeting of the board of directors.
+
+(3) A building society transferring its engagements under subsection (1) shall give notice of the transfer to the Island Record Office.
+
+(4) A transfer of engagements between building societies shall not have effect unless notice of the transfer has been given to the Island Record Office, and the transfer has been approved by the Supervisory Committee under section 98(5).
+
+Supplementary provisions relating to societies.
+98.—(1) A building society (in this section referred to as "the relevant society") shall act in accordance with subsection (2) where it desires to—
+
+(a) unite with one or more other building societies;
+
+(b) transfer its engagements to another building society; or
+
+(c) undertake to fulfil the engagements of another building society.
+
+(2) Unless the Supervisor has, by notice in writing, exempted the relevant society from the provisions of this section, the relevant society shall send to each of its members a statement in terms approved by the Supervisor concerning—
+
+(a) the financial position of the relevant society and that of the other building society or societies concerned;
+
+(b) the interest of the directors of the relevant society in the union or transfer of engagements;
+
+(c) the compensation or other consideration proposed to be paid to the directors or other officers of the relevant society, and of the other building society or societies concerned; and
+
+(d) the payments, if any, to be made to members of the relevant society, and of the other building society or societies concerned, in consideration of the union or transfer of engagements.
+
+(3) The Supervisory Committee may require a report from the external auditors of the societies concerned, on any aspect of the statement made under subsection (2).
+
+[END OF RESTORED TEXT: the MoJ PDF resumes on printed page 96 with the words "from the external auditors ..." in s.98(3), above, then s.98(4).]
 
 (4) The relevant society shall apply to the Supervisory Committee to approve the union or transfer of engagements.
 
