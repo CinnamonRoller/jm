@@ -70,5 +70,25 @@ class T(unittest.TestCase):
         self.assertEqual(R.norm("The Companies Act, 2004"), "companies act")
 
 
+class OcrMarkers(unittest.TestCase):
+    def parse(self, body):
+        with tempfile.NamedTemporaryFile("w", suffix=".md", delete=False, encoding="utf-8") as f:
+            f.write("---\ntitle: \"T\"\n---\n" + body)
+        try:
+            return S.parse_act(f.name)
+        finally:
+            os.unlink(f.name)
+
+    def test_ocr_subsection_one_and_comma_marker(self):
+        a = self.parse("**1.** One.\n\n4.41) Subject to this Act the Board may act.\n\nMonitoring Orders 5,(1) The DPP may apply.\n\n**6.** Six.\n")
+        keys = {s["key"] for s in a["sections"]}
+        self.assertTrue({"1", "4", "5", "6"} <= keys, keys)
+
+    def test_stray_high_number_does_not_set_last_section(self):
+        body = "".join(f"**{n}.** Text {n}.\n\n" for n in range(1, 11)) + "236.-(1) Misread six.\n"
+        a = self.parse(body)
+        self.assertEqual(a["max_section"], 10)
+
+
 if __name__ == "__main__":
     unittest.main()

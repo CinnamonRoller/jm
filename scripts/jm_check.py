@@ -7,6 +7,7 @@ Findings are CANDIDATES for human review, not confirmed errors: the source text 
 the section parser is heuristic. Each reference is graded:
   A  target missing from an Act whose sections were well recovered (coverage >= 0.9) and number <= last section
   B  target number beyond the last section found (wrong number, OCR error, or a different kind of provision)
+  D  target looks like an OCR merge of a section and its "(1)" (e.g. "271" for "27 (1)"); not a finding
   C  target missing but the Act was only partly recovered (coverage < 0.9) -- most likely a parser/OCR miss
 """
 import collections, csv, json, os, re, sys
@@ -28,6 +29,8 @@ def read_meta(path):
 def grade(r):
     if r.get("target_exists") is not False:
         return None
+    if r.get("ocr_variant"):
+        return "D"
     n = int(re.match(r"\d+", r["target_section"]).group())
     cov = r.get("target_coverage", 0)
     if cov < 0.9:
@@ -106,7 +109,8 @@ def main():
     L.append("| Grade | Meaning | Count |\n|---|---|---|")
     L.append(f"| A | missing from a well-recovered Act, number within range | {gi['A']} |")
     L.append(f"| B | number beyond the last section found | {gi['B']} |")
-    L.append(f"| C | missing, but the Act was only partly recovered (likely a parser/OCR miss) | {gi['C']} |\n")
+    L.append(f"| C | missing, but the Act was only partly recovered (likely a parser/OCR miss) | {gi['C']} |")
+    L.append(f"| D | target looks like an OCR merge of a section number with its \"(1)\" (e.g. 271 for 27(1)); not a finding | {gi['D']} |\n")
     L.append("### References to another Act whose section was not found\n")
     L.append(f"A: {ge['A']}, B: {ge['B']}, C: {ge['C']} (`analysis/dangling_external.csv`). References to Acts that are not in the "
              "corpus cannot be checked.\n")

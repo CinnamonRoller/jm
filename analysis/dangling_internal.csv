@@ -1,23 +1,14 @@
 grade,source,source_section,line,kind,target_act,target_section,target_sub,target_max,target_coverage,text
 A,bauxite-production-levy-act,2,73,internal,bauxite-production-levy-act,11B,,15,1.0,payer Appeals appointed under section 11B of the Re
 A,casino-gaming-act,60,1676,internal,casino-gaming-act,59F,,73,0.986,cation Fund established under section 59F of the Be
-A,criminal-justice-plea-negotiations-and-agreement-act,12,218,internal,criminal-justice-plea-negotiations-and-agreement-act,11,,22,0.955,"of the matters referred to in section 11, the Judg"
-A,defence-act,202,3061,internal,defence-act,201,,208,0.928,dance under subsection (1) of section 201; or (b) t
-A,defence-act,203,3073,internal,defence-act,201,,208,0.928, Board by notice served under section 201 to call o
-A,defence-act,204,3085,internal,defence-act,201,,208,0.928,"otice under subsection (2) of section 201, shall- ("
-A,defence-act,204,3085,internal,defence-act,201,,208,0.928,"otice under subsection (2) o€ section 201, and his "
-A,drug-offences-forfeiture-of-proceeds-act,45,1399,internal,drug-offences-forfeiture-of-proceeds-act,44,,56,0.946,erred to in subsection (1) of section 44 shall not
-A,drug-offences-forfeiture-of-proceeds-act,45,1399,internal,drug-offences-forfeiture-of-proceeds-act,44,1,56,0.946, the constable referred to in section 44 (1); (ii) ens
-A,drug-offences-forfeiture-of-proceeds-act,49,1527,internal,drug-offences-forfeiture-of-proceeds-act,44,,56,0.946,"**49.** For the purposes of sections 44 to 48, ""financi"
-A,education-act,2,143,internal,education-act,5,,44,0.977,ssion established pursuant to section 5; *i9/1980
+A,casino-gaming-act,27,2258,internal,casino-gaming-act,42AE,,73,0.986,aud; section 39-Burglary; and section 42AExtortion. 
 A,electronic-transactions-act,12,361,internal,electronic-transactions-act,31G,,38,1.0,not affect the application of section 31G or 3 1H of the
 A,fair-competition-act,28,751,internal,fair-competition-act,27,1,54,0.963,ds on any ground mentioned in section 27 (1) addition 
 A,fair-competition-act,28,751,internal,fair-competition-act,27,I,54,0.963,"ods in respect of a contra-of section 27 (I), it is pr"
 A,fair-competition-act,28,751,internal,fair-competition-act,27,1,54,0.963, months acted as described in section 27 (1) (a) or had in
 A,fair-competition-act,28,751,internal,fair-competition-act,27,1,54,0.963,ention to act as described in section 27 (1) (b) in relati
+A,firearms-act,34,917,internal,firearms-act,44,,52,0.904,"ppropriate duty prescribed by section 44, every li"
 A,human-employment-and-resource-training-act,2,103,internal,human-employment-and-resource-training-act,18,,24,0.958,"cted for training pursuant to section 18; ""wages"" "
-A,independent-commissions-of-investigations-act,27,768,internal,independent-commissions-of-investigations-act,21,3,38,0.947, the Perjury Act by virtue of section 21(3) of this \
-A,jamaica-constitution-order-in-council-1962,6,225,internal,jamaica-constitution-order-in-council-1962,51,,138,0.913,had been made in pursuance of section 51 of the Co
 A,jamaica-constitution-order-in-council-1962,29,1601,internal,jamaica-constitution-order-in-council-1962,30,,138,0.913,appointment of a deputy under section 30 of this C
 A,jamaica-constitution-order-in-council-1962,49,2099,internal,jamaica-constitution-order-in-council-1962,25,,138,0.913,") In so far as it alters- (a) sections 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, subsecti"
 A,jamaica-constitution-order-in-council-1962,49,2099,internal,jamaica-constitution-order-in-council-1962,89,,138,0.913,"subsection (3) of section 48, sections 66, 67, 82, 83, 84,85, 86, 87, 88, 89,90, 91, 94, subsecti"
@@ -25,7 +16,6 @@ A,jamaica-constitution-order-in-council-1962,49,2099,internal,jamaica-constituti
 A,jamaica-constitution-order-in-council-1962,49,2099,internal,jamaica-constitution-order-in-council-1962,97,,138,0.913,"(3, (6) or (7) of section 96, sections 97, 98, 99, subsecti"
 A,jamaica-constitution-order-in-council-1962,49,2099,internal,jamaica-constitution-order-in-council-1962,98,,138,0.913,"(3, (6) or (7) of section 96, sections 97, 98, 99, subsecti"
 A,jamaica-constitution-order-in-council-1962,49,2099,internal,jamaica-constitution-order-in-council-1962,99,,138,0.913,"(3, (6) or (7) of section 96, sections 97, 98, 99, subsecti"
-A,jamaica-constitution-order-in-council-1962,49,2099,internal,jamaica-constitution-order-in-council-1962,121,,138,0.913," (3), (4), (5), (6) or (7) of section 121, sections"
 A,jamaica-constitution-order-in-council-1962,91,2817,internal,jamaica-constitution-order-in-council-1962,90,,138,0.913,rdance with the provisions of section 90 of.this C
 A,jamaica-constitution-order-in-council-1962,91,2817,internal,jamaica-constitution-order-in-council-1962,90,,138,0.913,e powers conferred on them by section 90 or this s
 A,jamaica-constitution-order-in-council-1962,91,2817,internal,jamaica-constitution-order-in-council-1962,90,,138,0.913,he powers conferred on him by section 90. *131201 
@@ -35,58 +25,52 @@ A,jamaica-constitution-order-in-council-1962,91,2817,internal,jamaica-constituti
 A,jamaica-constitution-order-in-council-1962,7,3001,internal,jamaica-constitution-order-in-council-1962,98,,138,0.913,ified under subsection (3) of section 98 of this C
 A,jamaica-constitution-order-in-council-1962,7,3001,internal,jamaica-constitution-order-in-council-1962,98,,138,0.913,ified under subsection (3) of section 98 of this C
 A,jamaica-constitution-order-in-council-1962,100,3037,internal,jamaica-constitution-order-in-council-1962,99,,138,0.913,ovisions of subsection (2) of section 99 of this C
-A,jamaica-constitution-order-in-council-1962,120,3437,internal,jamaica-constitution-order-in-council-1962,121,,138,0.913,ovisions of subsection (1) of section 121 of this C
+A,jamaica-racing-commission-act,30,401,internal,jamaica-racing-commission-act,25,,31,0.903,"suant to investigations under section 25, so, howe"
 A,jamaica-railway-corporation-act,59,1185,internal,jamaica-railway-corporation-act,57,,77,0.974,ared under section 56 z2md or section 57 to be of 
-A,justice-protection-act,7,362,internal,justice-protection-act,11,,26,0.962, is signed in accordance with section 11. The Comm
-A,land-development-and-utilization,22,537,internal,land-development-and-utilization,15,,29,0.966,uired by the Commission under section 15 to furnis
-A,land-development-and-utilization,29,661,internal,land-development-and-utilization,15,,29,0.966,"he provisions of Part II1, of sections 14 and 15, and of P"
+A,kingston-and-st-andrew-building-act,24,271,internal,kingston-and-st-andrew-building-act,25,,84,0.976,"Act, or the regulations under section 25, shall be"
 A,larceny-act,4,205,internal,larceny-act,37,,68,0.956,raph (a) of subsection (1) of section 37 and parag
 A,larceny-act,59,859,internal,larceny-act,28,,68,0.956,ommit an 7ji965 offence under section 28 shall be 
 A,larceny-act,67,991,internal,larceny-act,28,,68,0.956," and (c) of subsection (1) of section 28, such fir"
-A,leprosy-act,33,440,internal,leprosy-act,11,,37,0.973," with under the provisions of section 11, or remov"
 A,national-solid-waste-management-act,52,949,internal,national-solid-waste-management-act,46,,69,0.957,t. *MShmenl for offence under sections 46.47 and 48
 A,national-solid-waste-management-act,53,953,internal,national-solid-waste-management-act,46,,69,0.957,"ffence referred to in 53.-(1) sections 46, 47 and 48 and such "
 A,national-solid-waste-management-act,55,1011,internal,national-solid-waste-management-act,46,,69,0.957," to any proceedings for under section 46, 47 or 48, where li"
 A,natural-resources-conservation-authority-act,17,351,internal,natural-resources-conservation-authority-act,34,,43,0.977,ision may be made pursuant to section 34; and the 
 A,natural-resources-conservation-authority-act,17,351,internal,natural-resources-conservation-authority-act,34,,43,0.977, dismissal of an appeal under section 34 relating 
 A,natural-resources-conservation-authority-act,19,391,internal,natural-resources-conservation-authority-act,34,,43,0.977, appeal to the Tribunal under section 34 fails to 
+A,natural-resources-conservation-authority-act,12,737,internal,natural-resources-conservation-authority-act,34,1,43,0.977, of Jamaica. SECOND SCHEDULE (section 34(1) ) Constit
 A,nurses-and-midwives-act,12,283,internal,nurses-and-midwives-act,15,,17,0.941,urred under subsection (1) of section 15 by the ap
 A,parish-councils-act,13,697,internal,parish-councils-act,113A,,133,0.962,ion 109 and subsection (2) of section 113A shall 321
 A,parish-councils-act,22,927,internal,parish-councils-act,24,,133,0.962,g regard to the provisions of section 24; and (c) 
-A,parish-councils-act,27,1025,internal,parish-councils-act,31,,133,0.962,rdance with the provisions of section 31 or of sec
 A,parish-councils-act,29,1155,internal,parish-councils-act,24,,133,0.962,"rdance with the provisions of section 24, the retu"
-A,parish-councils-act,34,1349,internal,parish-councils-act,31,,133,0.962,ovisions of subsection (3) of section 31 the presi
 A,parish-councils-act,38,1389,internal,parish-councils-act,28,,133,0.962,pecified by subsection (7) of section 28 shall be 
 A,parish-councils-act,38,1389,internal,parish-councils-act,28,,133,0.962,nder subsection (2) or (3) of section 28 to take a
-A,parish-councils-act,40,1449,internal,parish-councils-act,31,,133,0.962,"by subsection (1) initials of section 31, he shall"
 A,parish-councils-act,40A,1557,internal,parish-councils-act,40C,,133,0.962,d Authority established under section 40C may halt 
 A,parish-councils-act,46A,1809,internal,parish-councils-act,52A,,133,0.962,of 46A.-(1) The provisions of sections 52A and 52B of the fa
 A,parish-councils-act,46A,1809,internal,parish-councils-act,52B,,133,0.962,of 46A.-(1) The provisions of sections 52A and 52B of the fa
 A,parish-councils-act,109,2679,internal,parish-councils-act,93,,133,0.962," this tion of the Act, except sections 10, 11, 84, 88, 89, 90, 91, 92, 93, 101, hnds Cla"
-A,pharmacy-act,9,181,internal,pharmacy-act,11,,27,0.963,s who under subsection (1) of section 11 shall be 
-A,pharmacy-act,9,181,internal,pharmacy-act,11,,27,0.963,itled under subsection (2) of section 11 to be reg
-A,police-public-complaints-act,14,314,internal,police-public-complaints-act,11,l,25,0.92,"ddition to the requirement of section 11 (l), person r"
-A,police-public-complaints-act,23,468,internal,police-public-complaints-act,22,,25,0.92,ation or things men-tioned in section 22 in a mann
+A,police-public-complaints-act,23,468,internal,police-public-complaints-act,22,,25,0.96,ation or things men-tioned in section 22 in a mann
 A,public-defender-interim-act,19,441,internal,public-defender-interim-act,1,,30,1.0,"rejudice to the provisions of sections 17 and 1 8, make s"
-A,registration-of-titles,14,573,internal,registration-of-titles,9,,180,0.978,inted under the provisions of section 9 to act as
-A,retiring-allowances-legislative-service-act,8,61,internal,retiring-allowances-legislative-service-act,0,,15,1.0,ected under subsection (2) of section 0 7 b recei
-A,sexual-offences-act,9,403,internal,sexual-offences-act,0,,41,0.951,commits an offence under this section 0 convictio
+A,registration-strata-titles-act,5,211,internal,registration-strata-titles-act,5A,,34,1.0,"TM TA TITLES) accordance with section 5A, it may d"
+A,registration-strata-titles-act,5,211,internal,registration-strata-titles-act,5A,2,34,1.0,able steps in accordance with section 5A(2) for the p
+A,registration-strata-titles-act,5D,329,internal,registration-strata-titles-act,5C,4,34,1.0,"ration of a certificate under section 5C(4), and in a"
+A,registration-strata-titles-act,15A,581,internal,registration-strata-titles-act,5A,,34,1.0,"yment under subsection (6) of section 5A, shall no"
+A,registration-strata-titles-act,15A,581,internal,registration-strata-titles-act,5A,,34,1.0,"pursuant to subsection (6) of section 5A, the Trib"
 A,shipping-act,79,2383,internal,shipping-act,89,,461,0.98,"**79.** For the purposes of sections 80 to 89, unless t"
 A,shipping-act,84,2449,internal,shipping-act,89,,461,0.98, a forced sale referred to in sections 89 and 90 the ship 
-A,shipping-act,244,4759,internal,shipping-act,261,,461,0.98,**244.** Nothing in sections 245 to 261 or in any
-A,shipping-act,259,5019,internal,shipping-act,261,,461,0.98,en extended when permitted by section 261 ; ( b ) i
-A,spirit-licence-act,20,534,internal,spirit-licence-act,19,,72,0.903,comply with the provisions of section 19; (k) that
-A,spirit-licence-act,71,1250,internal,spirit-licence-act,2,,72,0.903,en notice of opposition under section 2 1. *S. 41
-B,aircraft-tokyo-hague-and-montreal-conventions-act,18,435,internal,aircraft-tokyo-hague-and-montreal-conventions-act,41,,29,1.0,prejudice to the operation of section 41 of the Cr
+A,spirit-licence-act,20,534,internal,spirit-licence-act,19,,72,0.944,comply with the provisions of section 19; (k) that
+A,spirit-licence-act,3,1324,internal,spirit-licence-act,35,,72,0.944,special licence granted under section 35 ## SECOND
 B,aircraft-tokyo-hague-and-montreal-conventions-act,21,465,internal,aircraft-tokyo-hague-and-montreal-conventions-act,49,,29,1.0, Subject to subsection (4) of section 49 of the In
+B,aliens-act,1,483,internal,aliens-act,38,,23,1.0,ruptcy Act. Any offence under section 38 or 44 of the Be
+B,aliens-act,1,483,internal,aliens-act,44,,23,1.0,ruptcy Act. Any offence under section 38 or 44 of the Be
 B,approved-organizations-and-authorities-loans-etc-act,2,39,internal,approved-organizations-and-authorities-loans-etc-act,48C,l,6,1.0,s for total debt specified in section 48C(l)(b) of the 'F
 B,approved-organizations-and-authorities-loans-etc-act,3,77,internal,approved-organizations-and-authorities-loans-etc-act,24,,6,1.0,"bed by regulations made under section 24 of , the "
 B,architects-registration-act,3,145,internal,architects-registration-act,28,,24,1.0,te to which the provisions of section 28 the Inter
-B,banana-board-act,17,345,internal,banana-board-act,161,,29,1.0,person is employed under this section 1611965 partl
 B,beach-control-act,28,679,internal,beach-control-act,80,,56,1.0,ard to the provisions of this section 80 far as su
 B,caribbean-community-establishment-services-capital-and-movement-of-community-nationals-act,3,175,internal,caribbean-community-establishment-services-capital-and-movement-of-community-nationals-act,30,,28,1.0,ded by regulations made under section 30. *~ i g h
-B,children-adoption-of-act,8,225,internal,children-adoption-of-act,29,b,26,0.923,t* *such* (2) Notwithstanding section 29(b) of the In
-B,children-adoption-of-act,20,475,internal,children-adoption-of-act,135,,26,0.923,uthorized to make rules under section 135 of the Ju
+B,casino-gaming-act,27,2258,internal,casino-gaming-act,244,,73,0.986,lement by clerks or servants; section 244onversion;
+B,casino-gaming-act,27,2258,internal,casino-gaming-act,208,,73,0.986,Act or a reconstruction under section 208 of that A
+B,children-adoption-of-act,8,225,internal,children-adoption-of-act,29,b,26,1.0,t* *such* (2) Notwithstanding section 29(b) of the In
+B,children-adoption-of-act,20,475,internal,children-adoption-of-act,135,,26,1.0,uthorized to make rules under section 135 of the Ju
 B,cocoa-industry-board-act,8,283,internal,cocoa-industry-board-act,29,,24,1.0,"n those specified in the said section 29, so, howe"
 B,coffee-industry-regulation-act,7,171,internal,coffee-industry-regulation-act,29,,21,1.0,ithstanding the provisions of section 29 of Interp
 B,contractors-levy-act,3,96,internal,contractors-levy-act,25,,14,1.0,egulated by the provisions of section 25k3 or sect
@@ -99,17 +83,30 @@ B,crime-prevention-of-act,3,41,internal,crime-prevention-of-act,39,,6,1.0,common
 B,crime-prevention-of-act,3,41,internal,crime-prevention-of-act,20,,6,1.0,"m-mitted; (4 an offence under section 20, or secti"
 B,crime-prevention-of-act,3,41,internal,crime-prevention-of-act,22,,6,1.0," offence under section 20, or section 22, or secti"
 B,crime-prevention-of-act,3,41,internal,crime-prevention-of-act,36,,6,1.0,"section 20, or section 22, or section 36, of the O"
-B,criminal-justice-plea-negotiations-and-agreement-act,3,86,internal,criminal-justice-plea-negotiations-and-agreement-act,94,,22,0.955, of Public Prosecutions under section 94 of the.Co
+B,criminal-justice-plea-negotiations-and-agreement-act,3,86,internal,criminal-justice-plea-negotiations-and-agreement-act,94,,22,1.0, of Public Prosecutions under section 94 of the.Co
 B,crown-proceedings-act,14,315,internal,crown-proceedings-act,130,,33,1.0,ithstanding the provisions of section 130 of the Ju
 B,crown-proceedings-act,19,399,internal,crown-proceedings-act,210,,33,1.0,ature (Supreme Court) Act and section 210 of the Ju
+B,crown-proceedings-act,1,613,internal,crown-proceedings-act,188,,33,1.0,udicature (Residen Proviso to section 188. Magistra
+B,crown-proceedings-act,1,613,internal,crown-proceedings-act,63,,33,1.0,"”. Parishes Water Section 62, section 63 delete th"
 B,defence-act,14,475,internal,defence-act,212,,208,0.928,) to (g) of subsection (1) of section 212. (2) The 
-B,defence-act,195,2925,internal,defence-act,811,,208,0.928,erred to the said class under section 811969 29; *3
 B,defence-act,202,3061,internal,defence-act,209,,208,0.928,"raph (c) of subsection (1) of section 209, be deeme"
+B,dental-act,117,563,internal,dental-act,29,b,18,0.944,ment and* (3) Notwithstanding section 29(b) of the In
 B,early-childhood-act,3,125,internal,early-childhood-act,28,,27,1.0,other than an offence against section 28) or the C
-B,education-act,20,575,internal,education-act,80,2,44,0.977,med to be an order made under section 80 (2) of that A
+B,education-act,20,575,internal,education-act,80,2,44,1.0,med to be an order made under section 80 (2) of that A
 B,emergency-powers-act,1,25,internal,emergency-powers-act,26,,1,1.0,purposes of subsection (4) of section 26 of the Co
 B,farm-loans-act,3,23,internal,farm-loans-act,15,,12,1.0,"bsection (1) of section 4 and section 15, the Gove"
+B,finger-prints-act,4B,101,internal,finger-prints-act,54B,,10,1.0,ation of the order made under section 54B of the Cr
+B,finger-prints-act,1,225,internal,finger-prints-act,46,,10,1.0,ice (Administration) Act- (a) section 46 (offences
+B,finger-prints-act,1,225,internal,finger-prints-act,52,,10,1.0, for harbouring thieves); (c) section 52 (assaults
+B,finger-prints-act,2,233,internal,finger-prints-act,15,,10,1.0,**2.** Any offence against section 15 (penaltie
+B,finger-prints-act,3,235,internal,finger-prints-act,34,,10,1.0, of the Road T d E c Act- (a) section 34 (driving 
+B,finger-prints-act,3,235,internal,finger-prints-act,34A,,10,1.0,uence of drink or drugs); (6) section 34A (driving 
+B,finger-prints-act,3,235,internal,finger-prints-act,45,,10,1.0,xceeds prescribed limit); (c) section 45 (unlawful
+B,finger-prints-act,3,235,internal,finger-prints-act,46,a,10,1.0,l user of motor vehicle); (6) section 46(a) (fraudule
+B,finger-prints-act,3,235,internal,finger-prints-act,29,,10,1.0,t. **5.** Any offence against section 29 (prohibit
+B,firearms-act,35,133,internal,firearms-act,54,,52,0.904,riminal within the meaning of section 54 of the Cr
 B,foreign-nationals-and-commonwealth-citizens-etc-act,10,387,internal,foreign-nationals-and-commonwealth-citizens-etc-act,29,,11,1.0,"n those specified in the said section 29, so, howe"
+B,gun-court-act,14,281,internal,gun-court-act,135,,20,1.0,Corn-mittee established under section 135 of the Ju
 B,housing-act,42,849,internal,housing-act,105,,62,1.0,giving the notice required by section 105 of that A
 B,human-employment-and-resource-training-act,12,301,internal,human-employment-and-resource-training-act,25,7,24,0.958,nt Schools in accordance with section 25 (7) of that A
 B,incest-punishment-act,5,44,internal,incest-punishment-act,47,,5,1.0,s guilty of any offence under section 47 or sectio
@@ -117,12 +114,14 @@ B,incest-punishment-act,5,44,internal,incest-punishment-act,48,,5,1.0,y offence 
 B,incest-punishment-act,5,44,internal,incest-punishment-act,47,,5,1.0,im guilty of an offence under section 47 or sectio
 B,incest-punishment-act,5,44,internal,incest-punishment-act,48,,5,1.0,n offence under section 47 or section 48 or sectio
 B,independent-commissions-of-investigations-act,10,386,internal,independent-commissions-of-investigations-act,40,l,38,0.947,"made* *called* (4) Subject to section 40(l)(b), and subs"
+B,industrial-and-provident-societies-act,55A,1075,internal,industrial-and-provident-societies-act,206,2,66,0.955,"irects. (2) The provisions of section 206 (2) to (5), a"
 B,institute-of-jamaica-act,3,127,internal,institute-of-jamaica-act,28,,20,1.0,rate dnd to the prdvisions of section 28 of the ~n
+B,inter-american-development-bank,5,75,internal,inter-american-development-bank,9,,7,1.0,**5.** The provisions of sections 2 to 9 inclusive
+B,inter-american-development-bank,5,75,internal,inter-american-development-bank,9,,7,1.0,rovisions of paragraph (a) of section 9 of Articl
 B,interpretation-act,66,173,internal,interpretation-act,70,,66,1.0, the Minister appointed under section 70 or a temp
 B,interpretation-act,66,173,internal,interpretation-act,73,,66,1.0,rary Minister appointed under section 73 of the Co
 B,interpretation-act,66,173,internal,interpretation-act,72,,66,1.0, being authorized pursuant to section 72 of the Co
 B,irrigation-act,8,489,internal,irrigation-act,199,,67,0.955,position of any charges under section 47 or 1999 otherwis
-B,jamaica-combined-cadet-force-act,6,43,internal,jamaica-combined-cadet-force-act,7,,6,1.0, made under the provisions of section 7 and shall
 B,jamaica-mortgage-bank,23,301,internal,jamaica-mortgage-bank,24,,23,0.913,ration shall (notwithstanding section 24 of the Ja
 B,judgments-and-awards-reciprocal-enforcement-act,6,98,internal,judgments-and-awards-reciprocal-enforcement-act,9,,6,1.0, include any country to which section 9 of the Co
 B,judicature-appellate-jurisdiction-act,33,479,internal,judicature-appellate-jurisdiction-act,54,,35,0.943,isdiction and authority under sections 54 to 60 inclusive
@@ -136,27 +135,21 @@ B,judicature-family-court-act,10,252,internal,judicature-family-court-act,12,,11
 B,judicature-family-court-act,10,252,internal,judicature-family-court-act,64,,11,1.0, Court tstablishd pursuant to section 64 such date
 B,judicature-family-court-act,10,252,internal,judicature-family-court-act,12,,11,1.0,those provisions by virtue of section 12 or of any
 B,judicature-revenue-court-act,8,63,internal,judicature-revenue-court-act,112,,11,0.909,r shall be an office to which section 112 of the Co
-B,kingston-and-st-andrew-water-supply-act,5,107,internal,kingston-and-st-andrew-water-supply-act,11,,10,0.9,"es Act, with the exception of sections 10, 11, 15, 16, 84: 88, 104 "
 B,kingston-and-st-andrew-water-supply-act,5,107,internal,kingston-and-st-andrew-water-supply-act,15,,10,0.9,"es Act, with the exception of sections 10, 11, 15, 16, 84: 88, 104 "
 B,kingston-and-st-andrew-water-supply-act,5,107,internal,kingston-and-st-andrew-water-supply-act,16,,10,0.9,"es Act, with the exception of sections 10, 11, 15, 16, 84: 88, 104 "
 B,kingston-and-st-andrew-water-supply-act,5,107,internal,kingston-and-st-andrew-water-supply-act,84,,10,0.9,"es Act, with the exception of sections 10, 11, 15, 16, 84: 88, 104 "
-B,kingston-and-st-andrew-water-supply-act,7,119,internal,kingston-and-st-andrew-water-supply-act,11,,10,0.9,"ith this Part save and except sections 10, 11, 84, 88, 90, 91, 92, 93, 101, 103, and 104."
 B,kingston-and-st-andrew-water-supply-act,7,119,internal,kingston-and-st-andrew-water-supply-act,84,,10,0.9,"ith this Part save and except sections 10, 11, 84, 88, 90, 91, 92, 93, 101, 103, and 104."
 B,kingston-and-st-andrew-water-supply-act,7,119,internal,kingston-and-st-andrew-water-supply-act,88,,10,0.9,"ith this Part save and except sections 10, 11, 84, 88, 90, 91, 92, 93, 101, 103, and 104."
 B,kingston-and-st-andrew-water-supply-act,7,119,internal,kingston-and-st-andrew-water-supply-act,90,,10,0.9,"ith this Part save and except sections 10, 11, 84, 88, 90, 91, 92, 93, 101, 103, and 104."
-B,kingston-and-st-andrew-water-supply-act,7,119,internal,kingston-and-st-andrew-water-supply-act,91,,10,0.9,"ith this Part save and except sections 10, 11, 84, 88, 90, 91, 92, 93, 101, 103, and 104."
 B,kingston-and-st-andrew-water-supply-act,7,119,internal,kingston-and-st-andrew-water-supply-act,92,,10,0.9,"ith this Part save and except sections 10, 11, 84, 88, 90, 91, 92, 93, 101, 103, and 104."
 B,kingston-and-st-andrew-water-supply-act,7,119,internal,kingston-and-st-andrew-water-supply-act,93,,10,0.9,"ith this Part save and except sections 10, 11, 84, 88, 90, 91, 92, 93, 101, 103, and 104."
-B,kingston-and-st-andrew-water-supply-act,7,119,internal,kingston-and-st-andrew-water-supply-act,101,,10,0.9,"ith this Part save and except sections 10, 11, 84, 88, 90, 91, 92, 93, 101, 103, and 104."
 B,kingston-and-st-andrew-water-supply-act,7,119,internal,kingston-and-st-andrew-water-supply-act,103,,10,0.9,"ith this Part save and except sections 10, 11, 84, 88, 90, 91, 92, 93, 101, 103, and 104."
 B,kingston-improvements-act,3,259,internal,kingston-improvements-act,84,,74,1.0,"the Lands Clauses Act, except sections 10, 11, 15, 16, 67, 68, 84, 88, 89, 90, 91, 92, 93, 101, 103, 104 and 105, so far a"
 B,kingston-improvements-act,3,259,internal,kingston-improvements-act,88,,74,1.0,"the Lands Clauses Act, except sections 10, 11, 15, 16, 67, 68, 84, 88, 89, 90, 91, 92, 93, 101, 103, 104 and 105, so far a"
 B,kingston-improvements-act,3,259,internal,kingston-improvements-act,89,,74,1.0,"the Lands Clauses Act, except sections 10, 11, 15, 16, 67, 68, 84, 88, 89, 90, 91, 92, 93, 101, 103, 104 and 105, so far a"
 B,kingston-improvements-act,3,259,internal,kingston-improvements-act,90,,74,1.0,"the Lands Clauses Act, except sections 10, 11, 15, 16, 67, 68, 84, 88, 89, 90, 91, 92, 93, 101, 103, 104 and 105, so far a"
-B,kingston-improvements-act,3,259,internal,kingston-improvements-act,91,,74,1.0,"the Lands Clauses Act, except sections 10, 11, 15, 16, 67, 68, 84, 88, 89, 90, 91, 92, 93, 101, 103, 104 and 105, so far a"
 B,kingston-improvements-act,3,259,internal,kingston-improvements-act,92,,74,1.0,"the Lands Clauses Act, except sections 10, 11, 15, 16, 67, 68, 84, 88, 89, 90, 91, 92, 93, 101, 103, 104 and 105, so far a"
 B,kingston-improvements-act,3,259,internal,kingston-improvements-act,93,,74,1.0,"the Lands Clauses Act, except sections 10, 11, 15, 16, 67, 68, 84, 88, 89, 90, 91, 92, 93, 101, 103, 104 and 105, so far a"
-B,kingston-improvements-act,3,259,internal,kingston-improvements-act,101,,74,1.0,"the Lands Clauses Act, except sections 10, 11, 15, 16, 67, 68, 84, 88, 89, 90, 91, 92, 93, 101, 103, 104 and 105, so far a"
 B,kingston-improvements-act,3,259,internal,kingston-improvements-act,103,,74,1.0,"the Lands Clauses Act, except sections 10, 11, 15, 16, 67, 68, 84, 88, 89, 90, 91, 92, 93, 101, 103, 104 and 105, so far a"
 B,kingston-improvements-act,3,259,internal,kingston-improvements-act,104,,74,1.0,"the Lands Clauses Act, except sections 10, 11, 15, 16, 67, 68, 84, 88, 89, 90, 91, 92, 93, 101, 103, 104 and 105, so far a"
 B,kingston-improvements-act,3,259,internal,kingston-improvements-act,105,,74,1.0,"the Lands Clauses Act, except sections 10, 11, 15, 16, 67, 68, 84, 88, 89, 90, 91, 92, 93, 101, 103, 104 and 105, so far a"
@@ -164,20 +157,17 @@ B,kingston-improvements-act,3,259,internal,kingston-improvements-act,105,,74,1.0
 B,laboour-relations-and-industrial-disputes-act,24,951,internal,laboour-relations-and-industrial-disputes-act,195,,32,1.0,ovided in subsection ( I ) ot section 195 of the Ju
 B,laboour-relations-and-industrial-disputes-act,24,951,internal,laboour-relations-and-industrial-disputes-act,651,,32,1.0,section (3) the provisions of section 651 of the Ju
 B,laboour-relations-and-industrial-disputes-act,24,951,internal,laboour-relations-and-industrial-disputes-act,65,,32,1.0,an application under the said section 65 1. ( 5 ) 
-B,land-development-and-utilization,2,117,internal,land-development-and-utilization,100,,29,0.966,"ed acreage” means, subject to section 23, 100 3111976 *"
-B,land-development-and-utilization,10,331,internal,land-development-and-utilization,38,,29,0.966,of subsections (2) and (3) of section 38 of the &a
+B,land-development-and-utilization,2,117,internal,land-development-and-utilization,100,,29,1.0,"ed acreage” means, subject to section 23, 100 3111976 *"
+B,land-development-and-utilization,10,331,internal,land-development-and-utilization,38,,29,1.0,of subsections (2) and (3) of section 38 of the &a
 B,law-reform-age-of-majority-act,11,193,internal,law-reform-age-of-majority-act,24,,13,1.0,e granting of a licence under section 24 of the sa
 B,law-reform-huband-and-wife-act,2,28,internal,law-reform-huband-and-wife-act,16,,3,1.0,"an application under the said section 16, or give "
 B,main-roads-act,36,629,internal,main-roads-act,84,,36,1.0," the Lands Clauses Act except sections 10, 11, 12, 13, 14, 15, 16, 84, 88, 101, 104, 105 and excep"
 B,main-roads-act,36,629,internal,main-roads-act,88,,36,1.0," the Lands Clauses Act except sections 10, 11, 12, 13, 14, 15, 16, 84, 88, 101, 104, 105 and excep"
-B,main-roads-act,36,629,internal,main-roads-act,101,,36,1.0," the Lands Clauses Act except sections 10, 11, 12, 13, 14, 15, 16, 84, 88, 101, 104, 105 and excep"
 B,main-roads-act,36,629,internal,main-roads-act,104,,36,1.0," the Lands Clauses Act except sections 10, 11, 12, 13, 14, 15, 16, 84, 88, 101, 104, 105 and excep"
 B,main-roads-act,36,629,internal,main-roads-act,105,,36,1.0," the Lands Clauses Act except sections 10, 11, 12, 13, 14, 15, 16, 84, 88, 101, 104, 105 and excep"
 B,maintenance-act,2,97,internal,maintenance-act,41A,l,25,1.0,ed in each parish pursuant to section 41A(l)(b) of the Ju
-B,malicious-injuries-to-property-act,23,341,internal,malicious-injuries-to-property-act,421,,59,0.966, of the said offences in this section 4211969 *3rd 
-B,marriage-act,18,319,internal,marriage-act,81,,71,1.0,"to his right of refusal under section 81, by himse"
 B,meat-and-meat-prod-and-meat-by-prod-inspect-and-exp,17,445,internal,meat-and-meat-prod-and-meat-by-prod-inspect-and-exp,151,2,18,0.944,plying with the provisions of section 151(2) commits a
-B,medical-act,14,331,internal,medical-act,29,b,16,0.938,"d. *Act,* (2) Notwithstanding section 29 (b) of the In"
+B,medical-act,14,331,internal,medical-act,29,b,16,1.0,"d. *Act,* (2) Notwithstanding section 29 (b) of the In"
 B,merchandise-marks-act,16,435,internal,merchandise-marks-act,39,,21,0.952,deemed to be registered under section 39 of the S.
 B,motor-vehicles-insurance-third-party-risks-act,14,523,internal,motor-vehicles-insurance-third-party-risks-act,70,,25,1.0, of an order being made under section 70 of partic
 B,motor-vehicles-insurance-third-party-risks-act,23,689,internal,motor-vehicles-insurance-third-party-risks-act,29,,25,1.0,"n those specified in the said section 29, so, howe"
@@ -191,21 +181,18 @@ B,parishes-water-supply-act,9,245,internal,parishes-water-supply-act,84,,63,1.0,
 B,parishes-water-supply-act,9,245,internal,parishes-water-supply-act,88,,63,1.0,"art fands of this Act, except sections 10, 11, 84, 88, 89, 90, 91, 92, 93, 101, 103, 104 and 105, so far a"
 B,parishes-water-supply-act,9,245,internal,parishes-water-supply-act,89,,63,1.0,"art fands of this Act, except sections 10, 11, 84, 88, 89, 90, 91, 92, 93, 101, 103, 104 and 105, so far a"
 B,parishes-water-supply-act,9,245,internal,parishes-water-supply-act,90,,63,1.0,"art fands of this Act, except sections 10, 11, 84, 88, 89, 90, 91, 92, 93, 101, 103, 104 and 105, so far a"
-B,parishes-water-supply-act,9,245,internal,parishes-water-supply-act,91,,63,1.0,"art fands of this Act, except sections 10, 11, 84, 88, 89, 90, 91, 92, 93, 101, 103, 104 and 105, so far a"
 B,parishes-water-supply-act,9,245,internal,parishes-water-supply-act,92,,63,1.0,"art fands of this Act, except sections 10, 11, 84, 88, 89, 90, 91, 92, 93, 101, 103, 104 and 105, so far a"
 B,parishes-water-supply-act,9,245,internal,parishes-water-supply-act,93,,63,1.0,"art fands of this Act, except sections 10, 11, 84, 88, 89, 90, 91, 92, 93, 101, 103, 104 and 105, so far a"
-B,parishes-water-supply-act,9,245,internal,parishes-water-supply-act,101,,63,1.0,"art fands of this Act, except sections 10, 11, 84, 88, 89, 90, 91, 92, 93, 101, 103, 104 and 105, so far a"
 B,parishes-water-supply-act,9,245,internal,parishes-water-supply-act,103,,63,1.0,"art fands of this Act, except sections 10, 11, 84, 88, 89, 90, 91, 92, 93, 101, 103, 104 and 105, so far a"
 B,parishes-water-supply-act,9,245,internal,parishes-water-supply-act,104,,63,1.0,"art fands of this Act, except sections 10, 11, 84, 88, 89, 90, 91, 92, 93, 101, 103, 104 and 105, so far a"
 B,parishes-water-supply-act,9,245,internal,parishes-water-supply-act,105,,63,1.0,"art fands of this Act, except sections 10, 11, 84, 88, 89, 90, 91, 92, 93, 101, 103, 104 and 105, so far a"
 B,parishes-water-supply-act,9,245,internal,parishes-water-supply-act,105,,63,1.0,", 103, 104 and 105, so far as section 105 gives any"
-B,parliament-membership-questions-act,3,87,internal,parliament-membership-questions-act,41,,20,1.0,nder subsection (3) or (4) of section 41 of the Co
 B,parliament-membership-questions-act,15,225,internal,parliament-membership-questions-act,40,,20,1.0, of the Court. (2) Subject to sections 40 and 42 of the Ju
 B,parliament-membership-questions-act,15,225,internal,parliament-membership-questions-act,42,,20,1.0, of the Court. (2) Subject to sections 40 and 42 of the Ju
-B,parliament-membership-questions-act,17,231,internal,parliament-membership-questions-act,41,,20,1.0,with subsection (3) or (4) of section 41 of the Co
 B,parole-act,16,201,internal,parole-act,90,,21,1.0,vy Council in accordance with section 90 of the Co
+B,pensions-civil-service-family-benefits-act,1,469,internal,pensions-civil-service-family-benefits-act,82,,26,1.0,n respect of a contributor to section 82) of the A
 B,pensions-federal-civil-service-act,3,61,internal,pensions-federal-civil-service-act,112,,5,1.0, (iii) in any office to which section 112 of the Co
-B,pharmacy-act,23,521,internal,pharmacy-act,29,b,27,0.963,",* *such* (2) Notwithstanding section 29(b) of the In"
+B,pharmacy-act,23,521,internal,pharmacy-act,29,b,27,1.0,",* *such* (2) Notwithstanding section 29(b) of the In"
 B,poor-relief-officers-unified-service-act,2,35,internal,poor-relief-officers-unified-service-act,10,,2,1.0,escribed in subsection (1) of section 10 of the Pa
 B,port-of-authority-act,7,147,internal,port-of-authority-act,29,,19,1.0,"n those specified in the said section 29, so, howe"
 B,port-of-authority-act,10,189,internal,port-of-authority-act,29,,19,1.0,"n those specified in the said section 29, so, howe"
@@ -233,19 +220,24 @@ B,telegraph-act,2,89,internal,telegraph-act,84,,18,1.0,"porated with this Act, e
 B,telegraph-act,2,89,internal,telegraph-act,88,,18,1.0,"porated with this Act, except sections 10, 11,84,88,89,90,91,92,93,101,103,104 and 105, and exce"
 B,telegraph-act,2,89,internal,telegraph-act,89,,18,1.0,"porated with this Act, except sections 10, 11,84,88,89,90,91,92,93,101,103,104 and 105, and exce"
 B,telegraph-act,2,89,internal,telegraph-act,90,,18,1.0,"porated with this Act, except sections 10, 11,84,88,89,90,91,92,93,101,103,104 and 105, and exce"
-B,telegraph-act,2,89,internal,telegraph-act,91,,18,1.0,"porated with this Act, except sections 10, 11,84,88,89,90,91,92,93,101,103,104 and 105, and exce"
 B,telegraph-act,2,89,internal,telegraph-act,92,,18,1.0,"porated with this Act, except sections 10, 11,84,88,89,90,91,92,93,101,103,104 and 105, and exce"
 B,telegraph-act,2,89,internal,telegraph-act,93,,18,1.0,"porated with this Act, except sections 10, 11,84,88,89,90,91,92,93,101,103,104 and 105, and exce"
-B,telegraph-act,2,89,internal,telegraph-act,101,,18,1.0,"porated with this Act, except sections 10, 11,84,88,89,90,91,92,93,101,103,104 and 105, and exce"
 B,telegraph-act,2,89,internal,telegraph-act,103,,18,1.0,"porated with this Act, except sections 10, 11,84,88,89,90,91,92,93,101,103,104 and 105, and exce"
 B,telegraph-act,2,89,internal,telegraph-act,104,,18,1.0,"porated with this Act, except sections 10, 11,84,88,89,90,91,92,93,101,103,104 and 105, and exce"
 B,telegraph-act,2,89,internal,telegraph-act,105,,18,1.0,"porated with this Act, except sections 10, 11,84,88,89,90,91,92,93,101,103,104 and 105, and exce"
+B,tobacco-industry-regulation-act,5,106,internal,tobacco-industry-regulation-act,29,,8,1.0,ithstanding the provisions of section 29 of Interp
+B,tobacco-industry-regulation-act,5,106,internal,tobacco-industry-regulation-act,29,,8,1.0,"s than those specified in the section 29, so, howe"
+B,toll-roads-act,3,311,internal,toll-roads-act,32,1,17,0.941,"DS ACT ### REGULATIONS (under section 32 (1)) L,N. 114"
+B,toll-roads-act,3,311,internal,toll-roads-act,23,3,17,0.941,e by the Toll Regulator under section 23(3) ( a ) of the Act shall be 
+B,tourist-board-act,23,83,internal,tourist-board-act,238,,23,1.0, grant or renew licence under section 238. 2 3 ~ . 
+B,tourist-board-act,230,427,internal,tourist-board-act,24,,23,1.0,"tions (2) (a), (3) and (4) of section 24, if the l"
+B,trade-act,2,71,internal,trade-act,28,,20,1.0,te to which the provisions of section 28 of the In
+B,trade-act,9,243,internal,trade-act,210,,20,1.0,"tation, and the provisions of section 210 of the sa"
 B,transfer-tax-act,19,1229,internal,transfer-tax-act,346,,46,1.0,rticulars as are specified in section 346 of the Act. together
 B,transfer-tax-act,3,1291,internal,transfer-tax-act,349,,46,1.0,onferred by subsection (4) of section 349 of the Act. (3) If a
 B,travel-agencies-regulation-act,22A,428,internal,travel-agencies-regulation-act,29,b,23,1.0,*I S. 5.* (3) Notwithstanding section 29(b) of the In
 B,travel-tax-act,3,62,internal,travel-tax-act,15,,10,1.0,ithstanding the provisions of sections 15 and the T
 B,unit-trusts-act,19,665,internal,unit-trusts-act,164,,38,1.0,er is one of public concern. *section 164 as relate
-B,unit-trusts-act,19,665,internal,unit-trusts-act,161,,38,1.0, an inspector appointed under section 161 of that A
 B,unit-trusts-act,19,665,internal,unit-trusts-act,163,,38,1.0,ubstitution for references in section 163 to the co
 B,unit-trusts-act,19,665,internal,unit-trusts-act,163,,38,1.0,tively; (b) the deletion from section 163 of all re
 B,unit-trusts-act,19,665,internal,unit-trusts-act,162,,38,1.0,irs are invested by virtue of section 162 of the sa
@@ -254,7 +246,7 @@ B,unit-trusts-act,19,665,internal,unit-trusts-act,164,,38,1.0,ubstitution for re
 B,unit-trusts-act,1,975,internal,unit-trusts-act,164,,38,1.0," 1 or 38, or of provisions of section 164 of the c "
 B,university-hospital-act,9,233,internal,university-hospital-act,29,b,14,1.0,term not* (5) Notwithstanding section 29(b) of the In
 C,assets-tax-specified-bodies-act,2,33,internal,assets-tax-specified-bodies-act,16,,6,0.833, has been granted pursuant to section 16 of that A
-C,bank-of-jamaica-act,226,207,internal,bank-of-jamaica-act,22B,3,226,0.058,"o time, and the provisions of section 22B(3) shall app"
+C,bank-of-jamaica-act,226,207,internal,bank-of-jamaica-act,22B,3,32,0.375,"o time, and the provisions of section 22B(3) shall app"
 C,banking-act,24,553,internal,banking-act,20,,296,0.159,otice of refirsal pursuant to section 20 ( 2 ~ ) o
 C,banking-act,24,553,internal,banking-act,25D,,296,0.159,its assets in accordance with section 25D on an exp
 C,banking-act,24,553,internal,banking-act,25B,,296,0.159,ferred by this section and by sections 25B to 25F may be ex
@@ -262,42 +254,38 @@ C,banking-act,24,553,internal,banking-act,25F,,296,0.159,ferred by this section 
 C,banking-act,29D,711,internal,banking-act,29C,,296,0.159,provision of this section and section 29C any forei
 C,bauxite-and-alumina-industries-special-provisions-act,6,137,internal,bauxite-and-alumina-industries-special-provisions-act,20,,19,0.789,roval of the Commission under section 20 of that A
 C,bauxite-and-alumina-industries-special-provisions-act,19,177,internal,bauxite-and-alumina-industries-special-provisions-act,99,,19,0.789,Act or regulations made under section 99 of that A
-C,betting-gaming-and-lotteries-act,8F,77,internal,betting-gaming-and-lotteries-act,14,,591,0.037,ent of his to a penalty under section 14. (2) If a
-C,betting-gaming-and-lotteries-act,9,87,internal,betting-gaming-and-lotteries-act,7,2A,591,0.037,sfy the criteria specified in section 7(2A); or (b) s
-C,betting-gaming-and-lotteries-act,33,179,internal,betting-gaming-and-lotteries-act,31A,,591,0.037,romoter of pool betting under section 31A; ar (c) b
-C,betting-gaming-and-lotteries-act,53,361,internal,betting-gaming-and-lotteries-act,42,,591,0.037,ing is carried on pursuant to section 42 or to any
-C,betting-gaming-and-lotteries-act,56,415,internal,betting-gaming-and-lotteries-act,48,,591,0.037,"fences in relatlon visions of section 48, every pe"
-C,betting-gaming-and-lotteries-act,58,467,internal,betting-gaming-and-lotteries-act,18,,591,0.037,by the Commission pursuant to section 18 or to any
-C,betting-gaming-and-lotteries-act,58,467,internal,betting-gaming-and-lotteries-act,48,,591,0.037,"to be proceeded against under section 48, be guilt"
-C,betting-gaming-and-lotteries-act,59C,513,internal,betting-gaming-and-lotteries-act,59A,1,591,0.037,)(i)(ii).* in accordance with section 59A(1) shall be 
-C,betting-gaming-and-lotteries-act,59C,513,internal,betting-gaming-and-lotteries-act,912,,591,0.037,r interest payable under this section 912000 may be
-C,betting-gaming-and-lotteries-act,59E,539,internal,betting-gaming-and-lotteries-act,37,,591,0.037,"**59E.** The provisions of section 37 shall, mu"
-C,betting-gaming-and-lotteries-act,59F,543,internal,betting-gaming-and-lotteries-act,44A,4,591,0.037,machine licensees pursuant to section 44A(4): and (b) 
-C,betting-gaming-and-lotteries-act,59F,543,internal,betting-gaming-and-lotteries-act,49,3,591,0.037,lottery licensees pursuant to section 49(3). 0 
-C,betting-gaming-and-lotteries-act,591,583,internal,betting-gaming-and-lotteries-act,59B,,591,0.037," (1). 1 (5) The provisions of sections 59B, 59C, 59D and 59E relating "
-C,betting-gaming-and-lotteries-act,591,583,internal,betting-gaming-and-lotteries-act,59D,,591,0.037," (1). 1 (5) The provisions of sections 59B, 59C, 59D and 59E relating "
-C,betting-gaming-and-lotteries-act,64,643,internal,betting-gaming-and-lotteries-act,16,,591,0.037,"64.+1)~ In construing section 16, 42 or 50, proceeds"
-C,betting-gaming-and-lotteries-act,64,643,internal,betting-gaming-and-lotteries-act,42,,591,0.037,"64.+1)~ In construing section 16, 42 or 50, proceeds"
-C,betting-gaming-and-lotteries-act,64,643,internal,betting-gaming-and-lotteries-act,50,,591,0.037,"64.+1)~ In construing section 16, 42 or 50, proceeds"
-C,betting-gaming-and-lotteries-act,64,643,internal,betting-gaming-and-lotteries-act,16,,591,0.037," For the purposes of the said sections 16,42 and 50 where any"
-C,betting-gaming-and-lotteries-act,64,643,internal,betting-gaming-and-lotteries-act,42,,591,0.037," For the purposes of the said sections 16,42 and 50 where any"
-C,betting-gaming-and-lotteries-act,64,643,internal,betting-gaming-and-lotteries-act,50,,591,0.037," For the purposes of the said sections 16,42 and 50 where any"
-C,bretton-woods-agreements-act,3,129,internal,bretton-woods-agreements-act,12,,56,0.232,11 of the Fund Agree-men4 and section 12 of Articl
-C,bretton-woods-agreements-act,18,495,internal,bretton-woods-agreements-act,12,g,56,0.232,"in accordance with Article V, section 12 (g) and, by a"
-C,bretton-woods-agreements-act,18,495,internal,bretton-woods-agreements-act,12,g,56,0.232,"this account under Article V, section 12 (g) to the to"
-C,bretton-woods-agreements-act,18,495,internal,bretton-woods-agreements-act,12,g,56,0.232,"this account under Article V, section 12 (g) to the to"
-C,bretton-woods-agreements-act,18,495,internal,bretton-woods-agreements-act,12,g,56,0.232,"ment Account under Article V, section 12(g) to the to"
-C,bretton-woods-agreements-act,4,965,internal,bretton-woods-agreements-act,30,,56,0.232," accordance with Article XII, section 30'). ( b ) "
-C,bretton-woods-agreements-act,7,1487,internal,bretton-woods-agreements-act,12,c,56,0.232,"N. 90/ 19931 under Article V, section 12 (c) that the "
-C,bretton-woods-agreements-act,2,1543,internal,bretton-woods-agreements-act,0,,56,0.232,"wing provisions: Article X11, section 2 (c), 0, (g), and"
+C,betting-gaming-and-lotteries-act,8F,77,internal,betting-gaming-and-lotteries-act,14,,66,0.561,ent of his to a penalty under section 14. (2) If a
+C,betting-gaming-and-lotteries-act,33,179,internal,betting-gaming-and-lotteries-act,31A,,66,0.561,romoter of pool betting under section 31A; ar (c) b
+C,betting-gaming-and-lotteries-act,53,361,internal,betting-gaming-and-lotteries-act,42,,66,0.561,ing is carried on pursuant to section 42 or to any
+C,betting-gaming-and-lotteries-act,56,415,internal,betting-gaming-and-lotteries-act,48,,66,0.561,"fences in relatlon visions of section 48, every pe"
+C,betting-gaming-and-lotteries-act,58,467,internal,betting-gaming-and-lotteries-act,18,,66,0.561,by the Commission pursuant to section 18 or to any
+C,betting-gaming-and-lotteries-act,58,467,internal,betting-gaming-and-lotteries-act,48,,66,0.561,"to be proceeded against under section 48, be guilt"
+C,betting-gaming-and-lotteries-act,59C,513,internal,betting-gaming-and-lotteries-act,59A,1,66,0.561,)(i)(ii).* in accordance with section 59A(1) shall be 
+C,betting-gaming-and-lotteries-act,59C,513,internal,betting-gaming-and-lotteries-act,912,,66,0.561,r interest payable under this section 912000 may be
+C,betting-gaming-and-lotteries-act,59E,539,internal,betting-gaming-and-lotteries-act,37,,66,0.561,"**59E.** The provisions of section 37 shall, mu"
+C,betting-gaming-and-lotteries-act,59F,543,internal,betting-gaming-and-lotteries-act,44A,4,66,0.561,machine licensees pursuant to section 44A(4): and (b) 
+C,betting-gaming-and-lotteries-act,59F,543,internal,betting-gaming-and-lotteries-act,49,3,66,0.561,lottery licensees pursuant to section 49(3). 0 
+C,betting-gaming-and-lotteries-act,591,583,internal,betting-gaming-and-lotteries-act,59B,,66,0.561," (1). 1 (5) The provisions of sections 59B, 59C, 59D and 59E relating "
+C,betting-gaming-and-lotteries-act,591,583,internal,betting-gaming-and-lotteries-act,59D,,66,0.561," (1). 1 (5) The provisions of sections 59B, 59C, 59D and 59E relating "
+C,betting-gaming-and-lotteries-act,64,643,internal,betting-gaming-and-lotteries-act,42,,66,0.561,"64.+1)~ In construing section 16, 42 or 50, proceeds"
+C,betting-gaming-and-lotteries-act,64,643,internal,betting-gaming-and-lotteries-act,50,,66,0.561,"64.+1)~ In construing section 16, 42 or 50, proceeds"
+C,betting-gaming-and-lotteries-act,64,643,internal,betting-gaming-and-lotteries-act,42,,66,0.561," For the purposes of the said sections 16,42 and 50 where any"
+C,betting-gaming-and-lotteries-act,64,643,internal,betting-gaming-and-lotteries-act,50,,66,0.561," For the purposes of the said sections 16,42 and 50 where any"
+C,betting-gaming-and-lotteries-act,16,789,internal,betting-gaming-and-lotteries-act,28,,66,0.561,t to the provisions of of the section 28 or sectio
+C,betting-gaming-and-lotteries-act,16,789,internal,betting-gaming-and-lotteries-act,14,,66,0.561, collected as penalties under section 14: (c) all 
+C,bretton-woods-agreements-act,3,129,internal,bretton-woods-agreements-act,12,,18,0.667,11 of the Fund Agree-men4 and section 12 of Articl
+C,bretton-woods-agreements-act,18,495,internal,bretton-woods-agreements-act,12,g,18,0.667,"in accordance with Article V, section 12 (g) and, by a"
+C,bretton-woods-agreements-act,18,495,internal,bretton-woods-agreements-act,12,g,18,0.667,"this account under Article V, section 12 (g) to the to"
+C,bretton-woods-agreements-act,18,495,internal,bretton-woods-agreements-act,12,g,18,0.667,"this account under Article V, section 12 (g) to the to"
+C,bretton-woods-agreements-act,18,495,internal,bretton-woods-agreements-act,12,g,18,0.667,"ment Account under Article V, section 12(g) to the to"
+C,bretton-woods-agreements-act,4,965,internal,bretton-woods-agreements-act,30,,18,0.667," accordance with Article XII, section 30'). ( b ) "
+C,bretton-woods-agreements-act,7,1487,internal,bretton-woods-agreements-act,12,c,18,0.667,"N. 90/ 19931 under Article V, section 12 (c) that the "
 C,broadcasting-and-radio-re-diffusion-act,11D,449,internal,broadcasting-and-radio-re-diffusion-act,22,,23,0.826,"t relates; and (6) subject to section 22, be valid"
 C,broadcasting-and-radio-re-diffusion-act,11D,449,internal,broadcasting-and-radio-re-diffusion-act,22,,23,0.826,"mion, system shdl, subject to section 22, be -vali"
 C,broadcasting-and-radio-re-diffusion-act,11D,449,internal,broadcasting-and-radio-re-diffusion-act,22,,23,0.826,"mme provider shdl, subject to section 22, be valid"
 C,broadcasting-and-radio-re-diffusion-act,11D,449,internal,broadcasting-and-radio-re-diffusion-act,22,,23,0.826,"lay service licence shall, to section 22- (a) be v"
 C,broadcasting-and-radio-re-diffusion-act,19,719,internal,broadcasting-and-radio-re-diffusion-act,20,,23,0.826,"given by the Commission under section 20 or 21, the Comm"
-C,broadcasting-and-radio-re-diffusion-act,19,719,internal,broadcasting-and-radio-re-diffusion-act,21,,23,0.826,"given by the Commission under section 20 or 21, the Comm"
 C,broadcasting-and-radio-re-diffusion-act,23,849,internal,broadcasting-and-radio-re-diffusion-act,29,,23,0.826,"han those specipd in the said section 29, so, howe"
-C,broadcasting-and-radio-re-diffusion-act,23,849,internal,broadcasting-and-radio-re-diffusion-act,21,,23,0.826,".* (5) In this section and in section 21, ""broadca"
 C,child-care-and-protection-act,35,711,internal,child-care-and-protection-act,33,,88,0.818,"ithstanding the provisions of sections 33 and 34, the Mini"
 C,child-care-and-protection-act,36,717,internal,child-care-and-protection-act,33,,88,0.818,"n of any of the provisions of section 33 or 34, any pers"
 C,child-care-and-protection-act,36,717,internal,child-care-and-protection-act,33,,88,0.818,"that any of the provisions of section 33, 34, 39 or 40 are being"
@@ -308,30 +296,20 @@ C,children-guardian-and-custody-act,14,23,internal,children-guardian-and-custody
 C,children-guardian-and-custody-act,16,53,internal,children-guardian-and-custody-act,12,,20,0.35,**16.** For the purposes of sections 12 to 15 (inclusiv
 C,children-guardian-and-custody-act,16,53,internal,children-guardian-and-custody-act,15,,20,0.35,**16.** For the purposes of sections 12 to 15 (inclusiv
 C,children-guardian-and-custody-act,19,87,internal,children-guardian-and-custody-act,135,,20,0.35,uthorized to make rules under section 135 of the Ju
-C,civil-aviation-act,18,1261,internal,civil-aviation-act,0,,61,0.443,for an aircraft to which this section 0 applies a
-C,companies-act,395,307,internal,companies-act,121,2,395,0.608,HEDULE* Contents (Required by section 121(2)) and form
-C,companies-act,8,367,internal,companies-act,11,a,395,0.608,s of a company referred to in section 11 (a) and (b) s
-C,companies-act,51,1097,internal,companies-act,44,,395,0.608,some person responsible under section 44 for the p
-C,companies-act,139,2229,internal,companies-act,272,,395,0.608,raph (a) of subsection (1) of section 272. [The inc
-C,companies-act,208,3595,internal,companies-act,206,,395,0.608, the Court under facilitating section 206 for the s
-C,companies-act,208,3595,internal,companies-act,206,,395,0.608,"ovisions of subsection (5) of section 206, the expr"
-C,companies-act,210,3679,internal,companies-act,206,,395,0.608,prejudice to the operation of sections 206 ro compan
-C,companies-act,212,3719,internal,companies-act,2,,395,0.608,*' 6* (3) In this section and sections 213 and 2 1 3 4 com
-C,companies-act,233,3839,internal,companies-act,232,,395,0.608,"atement to be submitted under section 232, or, in a"
-C,companies-act,233,3839,internal,companies-act,265,,395,0.608,he further powers provided in sections 265 and 266. Liquidat
-C,companies-act,306,4199,internal,companies-act,225,,395,0.608,"on of the Court A~~licetionof sections 225 shall, fo"
-C,companies-act,306,4199,internal,companies-act,225,,395,0.608,"25 shall, for the purposes of sections 225 and 226, be deeme"
-C,companies-act,306,4199,internal,companies-act,226,,395,0.608,"25 shall, for the purposes of sections 225 and 226, be deeme"
-C,companies-act,316,4257,internal,companies-act,317,,395,0.608,r. (3) In this section and in section 317 the expre
-C,companies-act,332,4451,internal,companies-act,33,,395,0.608," the L,S\ClS, Registrar under section 33 1 or othe"
-C,companies-act,339,4545,internal,companies-act,315,,395,0.608,nd subsections (2) and (6) of section 315 shall app
-C,companies-act,340,4561,internal,companies-act,3,,395,0.608,es fir winding established by section 3 of the Ju
-C,companies-act,346,4589,internal,companies-act,345,,395,0.608,~aI provisions as required by section 345 to be sub
-C,companies-act,347,4615,internal,companies-act,345,,395,0.608,"xcept where subsection (2) of section 345 applies, "
-C,companies-act,373,4693,internal,companies-act,372,,395,0.608,on Additional require- (1) of section 372 shall als
-C,companies-act,373,4693,internal,companies-act,372,,395,0.608,5) Nothing in this section or section 372 shall lim
-C,companies-act,375,4771,internal,companies-act,372,,395,0.608,"ions any of the provisions of sections 372, 373 and 374 shall be "
-C,companies-act,377,4777,internal,companies-act,46,,395,0.608,"''cctu""s~ deemed by virtue of section 46 to be a p"
+C,companies-act,139,2229,internal,companies-act,272,,395,0.754,raph (a) of subsection (1) of section 272. [The inc
+C,companies-act,208,3595,internal,companies-act,206,,395,0.754, the Court under facilitating section 206 for the s
+C,companies-act,208,3595,internal,companies-act,206,,395,0.754,"ovisions of subsection (5) of section 206, the expr"
+C,companies-act,210,3679,internal,companies-act,206,,395,0.754,prejudice to the operation of sections 206 ro compan
+C,companies-act,306,4199,internal,companies-act,225,,395,0.754,"on of the Court A~~licetionof sections 225 shall, fo"
+C,companies-act,306,4199,internal,companies-act,225,,395,0.754,"25 shall, for the purposes of sections 225 and 226, be deeme"
+C,companies-act,306,4199,internal,companies-act,226,,395,0.754,"25 shall, for the purposes of sections 225 and 226, be deeme"
+C,companies-act,316,4257,internal,companies-act,317,,395,0.754,r. (3) In this section and in section 317 the expre
+C,companies-act,339,4545,internal,companies-act,315,,395,0.754,nd subsections (2) and (6) of section 315 shall app
+C,companies-act,346,4589,internal,companies-act,345,,395,0.754,~aI provisions as required by section 345 to be sub
+C,companies-act,347,4615,internal,companies-act,345,,395,0.754,"xcept where subsection (2) of section 345 applies, "
+C,companies-act,373,4693,internal,companies-act,372,,395,0.754,on Additional require- (1) of section 372 shall als
+C,companies-act,373,4693,internal,companies-act,372,,395,0.754,5) Nothing in this section or section 372 shall lim
+C,companies-act,375,4771,internal,companies-act,372,,395,0.754,"ions any of the provisions of sections 372, 373 and 374 shall be "
 C,constabulary-force-act,50E,301,internal,constabulary-force-act,50B,4,58,0.845,Anything detained pursuant to section 50B (4) ShalI- (a
 C,constabulary-force-act,50F,313,internal,constabulary-force-act,50B,,58,0.845,"o which action is taken under section 50B, no perso"
 C,constabulary-force-act,50F,313,internal,constabulary-force-act,50B,4,58,0.845,"nt to the powers conferred by section 50B (4), that per"
@@ -385,7 +363,6 @@ C,corrections-act,40,111,internal,corrections-act,74,,80,0.875,"iting Justices r
 C,corrections-act,54,771,internal,corrections-act,1,,80,0.875,"s thereof. *,.Ypplicali on of sections 1 4 and 15."
 C,corrections-act,62,823,internal,corrections-act,58,,80,0.875,and work-release scheme under section 58 or a work
 C,corrections-act,62,823,internal,corrections-act,60,,80,0.875,58 or a work pro-gramme under section 60 continues
-C,corrections-act,64,833,internal,corrections-act,81,,80,0.875,"s made under paragraph (e) of section 81, a sum of"
 C,corrections-act,72,945,internal,corrections-act,82,,80,0.875,gulations made Minister under section 82. *General
 C,corrections-act,73,953,internal,corrections-act,82,,80,0.875,"ime by regulations made under section 82 assign, i"
 C,corrections-act,75,981,internal,corrections-act,74,l,80,0.875,"ting justices appointed under section 74 (l), or of on"
@@ -396,62 +373,59 @@ C,criminal-justice-administration-act,1,841,internal,criminal-justice-administra
 C,criminal-justice-administration-act,1,841,internal,criminal-justice-administration-act,2SE,3,58,0.724,**1.** An order made under section 25C (2) (6) or 2SE (3) (c) (hereinaf
 C,criminal-records-rehabilitation-of-offenders-act,13,67,internal,criminal-records-rehabilitation-of-offenders-act,11,,15,0.667,**13.** Nothing in section 11 shall aff
 C,criminal-records-rehabilitation-of-offenders-act,13,67,internal,criminal-records-rehabilitation-of-offenders-act,11,,15,0.667,ithstanding the provisions of section 11. [The inc
-C,customs-act,27,84,internal,customs-act,29,,260,0.715," Subject to the provisions of sections 25, 28 and 29 be Damage"
-C,customs-act,36,160,internal,customs-act,351,,260,0.715,in the time specified in that section 351 1957 S. 3
-C,customs-act,39,212,internal,customs-act,40,,260,0.715,o any conditions contained in section 40 in relati
-C,customs-act,42,266,internal,customs-act,40,,260,0.715,"es than are prescribed . , in sections 40 and 41 or any or"
-C,customs-act,42,266,internal,customs-act,41,,260,0.715,"es than are prescribed . , in sections 40 and 41 or any or"
-C,customs-act,42,266,internal,customs-act,40,,260,0.715,", (x), (xiii), (xix), (XX) of section 40; or (b) b"
-C,customs-act,42,266,internal,customs-act,40,,260,0.715,"(ix), (x), (xiii), or (XX) of section 40; or (c) a"
-C,customs-act,42,266,internal,customs-act,43,,260,0.715,bitions 44. The provisions of sections 39 to 43 shall be 
-C,customs-act,62,432,internal,customs-act,61,,260,0.715,nt any regulations made under section 61 shall be 
-C,customs-act,77,506,internal,customs-act,76,,260,0.715,**77.** The provision of section 76 shall app
-C,customs-act,78,514,internal,customs-act,76,,260,0.715,contrary to the provisions of section 76 or sectio
-C,customs-act,81,556,internal,customs-act,18,,260,0.715,r commences proceedings under section 18 within fo
-C,customs-act,82,598,internal,customs-act,17,,260,0.715,ve arisen for the purposes of section 17 until the
-C,customs-act,84,640,internal,customs-act,88,,260,0.715,and dealt with as provided in section 88. *Power t
-C,customs-act,95,730,internal,customs-act,122,,260,0.715,"ith, under the provisioris of sections 121 and 122. *Compens"
-C,customs-act,103,804,internal,customs-act,88,,260,0.715, with under the provisions of section 88. 
-C,customs-act,108,836,internal,customs-act,107,,260,0.715,"ons of the Commissioner under section 107, the dire"
-C,customs-act,114,900,internal,customs-act,122,,260,0.715, with under the provisions of section 122. 
-C,customs-act,116,906,internal,customs-act,118,,260,0.715,"n paid thereon as provided in section 118, or unles"
-C,customs-act,126,984,internal,customs-act,157,,260,0.715," aircraft, in accordance with section 157; and if a"
-C,customs-act,128,992,internal,customs-act,157,,260,0.715,"ps' stores in accordance with section 157, and deli"
-C,customs-act,134,1166,internal,customs-act,133,,260,0.715,"ip to which the provisions of section 133 apply, sh"
-C,customs-act,137,1180,internal,customs-act,133,,260,0.715,contrary to the provisions of sections 133 sections 
-C,customs-act,137,1180,internal,customs-act,133,,260,0.715,he provisions of sections 133 sections 133 to 138 or if any
-C,customs-act,137,1180,internal,customs-act,138,,260,0.715,he provisions of sections 133 sections 133 to 138 or if any
-C,customs-act,137,1180,internal,customs-act,133,,260,0.715,"he said *1412(J(J4* *,,:,,,,* sections 133 to 138 shall not"
-C,customs-act,137,1180,internal,customs-act,138,,260,0.715,"he said *1412(J(J4* *,,:,,,,* sections 133 to 138 shall not"
-C,customs-act,140,1212,internal,customs-act,133,,260,0.715,**140.** Nothing contained in sections 133 to 138 shall be 
-C,customs-act,140,1212,internal,customs-act,138,,260,0.715,**140.** Nothing contained in sections 133 to 138 shall be 
-C,customs-act,1,1216,internal,customs-act,139,,260,0.715,y or all of the provisions of sections 135 to 139 shall not
+C,customs-act,27,84,internal,customs-act,29,,260,0.727," Subject to the provisions of sections 25, 28 and 29 be Damage"
+C,customs-act,39,212,internal,customs-act,40,,260,0.727,o any conditions contained in section 40 in relati
+C,customs-act,42,266,internal,customs-act,40,,260,0.727,"es than are prescribed . , in sections 40 and 41 or any or"
+C,customs-act,42,266,internal,customs-act,41,,260,0.727,"es than are prescribed . , in sections 40 and 41 or any or"
+C,customs-act,42,266,internal,customs-act,40,,260,0.727,", (x), (xiii), (xix), (XX) of section 40; or (b) b"
+C,customs-act,42,266,internal,customs-act,40,,260,0.727,"(ix), (x), (xiii), or (XX) of section 40; or (c) a"
+C,customs-act,42,266,internal,customs-act,43,,260,0.727,bitions 44. The provisions of sections 39 to 43 shall be 
+C,customs-act,62,432,internal,customs-act,61,,260,0.727,nt any regulations made under section 61 shall be 
+C,customs-act,77,506,internal,customs-act,76,,260,0.727,**77.** The provision of section 76 shall app
+C,customs-act,78,514,internal,customs-act,76,,260,0.727,contrary to the provisions of section 76 or sectio
+C,customs-act,81,556,internal,customs-act,18,,260,0.727,r commences proceedings under section 18 within fo
+C,customs-act,82,598,internal,customs-act,17,,260,0.727,ve arisen for the purposes of section 17 until the
+C,customs-act,84,640,internal,customs-act,88,,260,0.727,and dealt with as provided in section 88. *Power t
+C,customs-act,95,730,internal,customs-act,122,,260,0.727,"ith, under the provisioris of sections 121 and 122. *Compens"
+C,customs-act,103,804,internal,customs-act,88,,260,0.727, with under the provisions of section 88. 
+C,customs-act,108,836,internal,customs-act,107,,260,0.727,"ons of the Commissioner under section 107, the dire"
+C,customs-act,114,900,internal,customs-act,122,,260,0.727, with under the provisions of section 122. 
+C,customs-act,116,906,internal,customs-act,118,,260,0.727,"n paid thereon as provided in section 118, or unles"
+C,customs-act,126,984,internal,customs-act,157,,260,0.727," aircraft, in accordance with section 157; and if a"
+C,customs-act,128,992,internal,customs-act,157,,260,0.727,"ps' stores in accordance with section 157, and deli"
+C,customs-act,134,1166,internal,customs-act,133,,260,0.727,"ip to which the provisions of section 133 apply, sh"
+C,customs-act,137,1180,internal,customs-act,133,,260,0.727,contrary to the provisions of sections 133 sections 
+C,customs-act,137,1180,internal,customs-act,133,,260,0.727,he provisions of sections 133 sections 133 to 138 or if any
+C,customs-act,137,1180,internal,customs-act,138,,260,0.727,he provisions of sections 133 sections 133 to 138 or if any
+C,customs-act,137,1180,internal,customs-act,133,,260,0.727,"he said *1412(J(J4* *,,:,,,,* sections 133 to 138 shall not"
+C,customs-act,137,1180,internal,customs-act,138,,260,0.727,"he said *1412(J(J4* *,,:,,,,* sections 133 to 138 shall not"
+C,customs-act,140,1212,internal,customs-act,133,,260,0.727,**140.** Nothing contained in sections 133 to 138 shall be 
+C,customs-act,140,1212,internal,customs-act,138,,260,0.727,**140.** Nothing contained in sections 133 to 138 shall be 
+C,customs-act,1,1216,internal,customs-act,139,,260,0.727,y or all of the provisions of sections 135 to 139 shall not
 C,dangerous-drugs-act,7A,127,internal,dangerous-drugs-act,12,,28,0.857, have the same meanings as in section 12. *Cultiva
-C,dental-act,117,563,internal,dental-act,29,b,117,0.154,ment and* (3) Notwithstanding section 29(b) of the In
 C,deposit-insurance-act,5,265,internal,deposit-insurance-act,4,,26,0.846,"t to the objects specified in section 4, and with"
 C,emergency-public-security-act,2,31,internal,emergency-public-security-act,26,,6,0.833,purposes of subsection (4) of section 26 2. of the
-C,employees-share-ownership-plan-act,11,511,internal,employees-share-ownership-plan-act,41,,28,0.786,hat amount. the provisions of section 41 of that A
 C,evidence-act,14,123,internal,evidence-act,65,,45,0.711,l orders made in pursuance of section 65 of that A
 C,evidence-act,14,123,internal,evidence-act,70,,45,0.711,by rules made in pursuance of section 70 of that A
 C,evidence-act,21,203,internal,evidence-act,20,,45,0.711,**21.** The provisions of sections 15 to 20 both incl
 C,executive-agencies-act,11,282,internal,executive-agencies-act,127,,19,0.842,nt of delegation issued under section 127 of the Co
-C,financial-administration-and-audit-act,9,207,internal,financial-administration-and-audit-act,117,1,75,0.48,he warrant issued pursuant to section 117(1) of the Co
-C,financial-administration-and-audit-act,13,297,internal,financial-administration-and-audit-act,118,,75,0.48,**13.** (1) Pursuant to section 118 of the Co
-C,financial-administration-and-audit-act,14D,431,internal,financial-administration-and-audit-act,115,,75,0.48,"**14D.** When, pursuant to section 115 of the Co"
-C,financial-administration-and-audit-act,19,527,internal,financial-administration-and-audit-act,18,a,75,0.48,d by the Minister pursuant to section 18 (a) without t
-C,financial-administration-and-audit-act,19,527,internal,financial-administration-and-audit-act,24L,,75,0.48,"nister. 511997 (4) Subject to section 24L, every ap"
-C,financial-administration-and-audit-act,19C,615,internal,financial-administration-and-audit-act,23,,75,0.48," subject to the provisions of sections 22 and 23, recover "
-C,financial-administration-and-audit-act,22,649,internal,financial-administration-and-audit-act,20,,75,0.48,charge made against him under section 20 shall hav
-C,financial-administration-and-audit-act,24,663,internal,financial-administration-and-audit-act,20,,75,0.48,t of any surcharge made under section 20 Rsovayaf 
-C,financial-administration-and-audit-act,24,663,internal,financial-administration-and-audit-act,23,,75,0.48," subject to the provisions of sections 22 and 23, be sued "
-C,financial-administration-and-audit-act,27,767,internal,financial-administration-and-audit-act,20,1,75,0.48,d as a loss as referred to in section 20 (1) (c). *Certifi
-C,financial-administration-and-audit-act,31,813,internal,financial-administration-and-audit-act,30,,75,0.48," exercise of his duties under section 30, the Audi"
-C,financial-administration-and-audit-act,31,813,internal,financial-administration-and-audit-act,25,,75,0.48,e of examining accounts under sections 25 and 28. (3) Ther
-C,financial-administration-and-audit-act,32,823,internal,financial-administration-and-audit-act,33A,,75,0.48,rovisions of this section and sections 33A to *33T-*
-C,financial-administration-and-audit-act,32,823,internal,financial-administration-and-audit-act,25,3,75,0.48,pon the Auditor-General under section 25(3); (b) seek
-C,financial-administration-and-audit-act,37,1009,internal,financial-administration-and-audit-act,20,1,75,0.48, a loss within the meaning of section 20 (1) (c). 
-C,financial-administration-and-audit-act,43,1095,internal,financial-administration-and-audit-act,44,,75,0.48,"or guarantees; (b) subject to section 44, an agree"
-C,financial-administration-and-audit-act,49,1157,internal,financial-administration-and-audit-act,20,1,75,0.48,r destruction as mentioned in section 20 (1) (c) has occur
+C,financial-administration-and-audit-act,9,207,internal,financial-administration-and-audit-act,117,1,49,0.714,he warrant issued pursuant to section 117(1) of the Co
+C,financial-administration-and-audit-act,13,297,internal,financial-administration-and-audit-act,118,,49,0.714,**13.** (1) Pursuant to section 118 of the Co
+C,financial-administration-and-audit-act,14D,431,internal,financial-administration-and-audit-act,115,,49,0.714,"**14D.** When, pursuant to section 115 of the Co"
+C,financial-administration-and-audit-act,19,527,internal,financial-administration-and-audit-act,18,a,49,0.714,d by the Minister pursuant to section 18 (a) without t
+C,financial-administration-and-audit-act,19,527,internal,financial-administration-and-audit-act,24L,,49,0.714,"nister. 511997 (4) Subject to section 24L, every ap"
+C,financial-administration-and-audit-act,19C,615,internal,financial-administration-and-audit-act,23,,49,0.714," subject to the provisions of sections 22 and 23, recover "
+C,financial-administration-and-audit-act,22,649,internal,financial-administration-and-audit-act,20,,49,0.714,charge made against him under section 20 shall hav
+C,financial-administration-and-audit-act,24,663,internal,financial-administration-and-audit-act,20,,49,0.714,t of any surcharge made under section 20 Rsovayaf 
+C,financial-administration-and-audit-act,24,663,internal,financial-administration-and-audit-act,23,,49,0.714," subject to the provisions of sections 22 and 23, be sued "
+C,financial-administration-and-audit-act,27,767,internal,financial-administration-and-audit-act,20,1,49,0.714,d as a loss as referred to in section 20 (1) (c). *Certifi
+C,financial-administration-and-audit-act,31,813,internal,financial-administration-and-audit-act,30,,49,0.714," exercise of his duties under section 30, the Audi"
+C,financial-administration-and-audit-act,31,813,internal,financial-administration-and-audit-act,25,,49,0.714,e of examining accounts under sections 25 and 28. (3) Ther
+C,financial-administration-and-audit-act,32,823,internal,financial-administration-and-audit-act,33A,,49,0.714,rovisions of this section and sections 33A to *33T-*
+C,financial-administration-and-audit-act,32,823,internal,financial-administration-and-audit-act,25,3,49,0.714,pon the Auditor-General under section 25(3); (b) seek
+C,financial-administration-and-audit-act,37,1009,internal,financial-administration-and-audit-act,20,1,49,0.714, a loss within the meaning of section 20 (1) (c). 
+C,financial-administration-and-audit-act,43,1095,internal,financial-administration-and-audit-act,44,,49,0.714,"or guarantees; (b) subject to section 44, an agree"
+C,financial-administration-and-audit-act,49,1157,internal,financial-administration-and-audit-act,20,1,49,0.714,r destruction as mentioned in section 20 (1) (c) has occur
 C,financial-institutions-act,2,197,internal,financial-institutions-act,45,6,256,0.148,"ee's capital base pursuant to section 45 (6); ""company"
 C,financial-institutions-act,2,197,internal,financial-institutions-act,15,,256,0.148, and (b) of subsection (2) of section 15; (b) any 
 C,financial-institutions-act,13,627,internal,financial-institutions-act,14,,256,0.148,of Jamaica in accordance with section 14; ( b ) ca
@@ -467,41 +441,19 @@ C,financial-institutions-act,37,1939,internal,financial-institutions-act,36,,256
 C,financial-institutions-act,37,1939,internal,financial-institutions-act,36,,256,0.148," of an order made pursuant to section 36, by a per"
 C,financial-institutions-act,37,1939,internal,financial-institutions-act,36,,256,0.148,peration of the provisions of section 36 and this 
 C,financial-institutions-act,37,1939,internal,financial-institutions-act,36,,256,0.148,"pursuant to subsection (1) of section 36, existing"
-C,finger-prints-act,4B,101,internal,finger-prints-act,54B,,10,0.8,ation of the order made under section 54B of the Cr
-C,fire-brigade-act,7,171,internal,fire-brigade-act,9,2,88,0.284, purposes of this section and section 9 (2)- “officer
-C,fire-brigade-act,7,171,internal,fire-brigade-act,9,2,88,0.284, purposes of this section and section 9 (2)- “officer
-C,firearms-act,35,133,internal,firearms-act,54,,118,0.398,riminal within the meaning of section 54 of the Cr
-C,firearms-act,3,193,internal,firearms-act,41,,118,0.398,other than an offence against section 41) or under
-C,firearms-act,6,243,internal,firearms-act,5,,118,0.398,-traveller who declares under section 5 that Furt
-C,firearms-act,34,917,internal,firearms-act,44,,118,0.398,"ppropriate duty prescribed by section 44, every li"
 C,fundamental-rights-additional-provisions-interim-act,3,57,internal,fundamental-rights-additional-provisions-interim-act,49,2,7,0.857,"scribed by, or in relation to section 49 (2) of the Co"
 C,fundamental-rights-additional-provisions-interim-act,7,99,internal,fundamental-rights-additional-provisions-interim-act,4,,7,0.857,"of, any of the pro-visions of sections 4 to 6 to the pr"
-C,gun-court-act,14,281,internal,gun-court-act,135,,88,0.239,Corn-mittee established under section 135 of the Ju
-C,hire-purchase-act,19,385,internal,hire-purchase-act,18,,22,0.773,"tes an agreement by virtue of section 18, then, su"
-C,hire-purchase-act,19,385,internal,hire-purchase-act,18,,22,0.773,"ent has been terminated under section 18, the purc"
-C,hire-purchase-act,19,385,internal,hire-purchase-act,18,,22,0.773,"ditional sale agreement under section 18, wrongful"
-C,hire-purchase-act,22,431,internal,hire-purchase-act,18,,22,0.773,hereby the right conferred by section 18 to termin
-C,hire-purchase-act,22,431,internal,hire-purchase-act,18,,22,0.773,sale agreement under the said section 18; or \- (c
-C,hire-purchase-act,22,431,internal,hire-purchase-act,11,,22,0.773,ondition implied by virtue of section 11. (4) Any 
-C,industrial-and-provident-societies-act,6A,335,internal,industrial-and-provident-societies-act,251,,130,0.492,"oses of hearing appeals under sections 6, 8 and 2512010 *S. 6"
-C,industrial-and-provident-societies-act,55A,1075,internal,industrial-and-provident-societies-act,206,2,130,0.492,"irects. (2) The provisions of section 206 (2) to (5), a"
-C,inter-american-development-bank,5,75,internal,inter-american-development-bank,9,,414,0.022,**5.** The provisions of sections 2 to 9 inclusive
-C,inter-american-development-bank,5,75,internal,inter-american-development-bank,9,,414,0.022,rovisions of paragraph (a) of section 9 of Articl
+C,hire-purchase-act,22,431,internal,hire-purchase-act,11,,22,0.818,ondition implied by virtue of section 11. (4) Any 
 C,international-development-association-agreement-act,4,45,internal,international-development-association-agreement-act,6,,10,0.7,"ivi. ~ ~ ~* The provisions of sections 2, 3, 4, 5, 6, 7, 8 and 9 of 5. *in"
 C,international-development-association-agreement-act,4,45,internal,international-development-association-agreement-act,7,,10,0.7,"ivi. ~ ~ ~* The provisions of sections 2, 3, 4, 5, 6, 7, 8 and 9 of 5. *in"
 C,international-development-association-agreement-act,4,45,internal,international-development-association-agreement-act,9,,10,0.7,"ivi. ~ ~ ~* The provisions of sections 2, 3, 4, 5, 6, 7, 8 and 9 of 5. *in"
 C,international-development-association-agreement-act,4,45,internal,international-development-association-agreement-act,9,,10,0.7,t to the proviso that nothing section 9 of Articl
 C,international-development-association-agreement-act,1,159,internal,international-development-association-agreement-act,12,,10,0.7,tion’s net income pursuant to section 12 of this A
-C,international-finance-corporation-agreement-act,5,297,internal,international-finance-corporation-agreement-act,4,,6,0.833,"ility provided in Article 11, section 4. (c) Any "
-C,international-finance-corporation-agreement-act,5,297,internal,international-finance-corporation-agreement-act,4,9,6,0.833,"n accordance with Article IV, section 4 (9). (b) In a"
-C,jamaica-cultural-development-commission-act,2,31,internal,jamaica-cultural-development-commission-act,3,,9,0.778,ent Commission established by section 3; “deputy 
-C,jamaica-racing-commission-act,30,401,internal,jamaica-racing-commission-act,25,,74,0.392,"suant to investigations under section 25, so, howe"
-C,judicature-supreme-court-act,27,217,internal,judicature-supreme-court-act,3,,51,0.627, Subject to subsection (2) of section 3 the Supre
-C,judicature-supreme-court-act,46,395,internal,judicature-supreme-court-act,45,,51,0.627,nless under the provisions of section 45 a trial w
+C,judicature-supreme-court-act,27,217,internal,judicature-supreme-court-act,3,,51,0.647, Subject to subsection (2) of section 3 the Supre
+C,judicature-supreme-court-act,46,395,internal,judicature-supreme-court-act,45,,51,0.647,nless under the provisions of section 45 a trial w
 C,judicature-supreme-court-additional-powers-of-registrar-act,7,39,internal,judicature-supreme-court-additional-powers-of-registrar-act,54,,9,0.778,"ny matter in bankruptcy, then section 54 and subse"
 C,judicature-supreme-court-additional-powers-of-registrar-act,7,39,internal,judicature-supreme-court-additional-powers-of-registrar-act,72,,9,0.778, if in such subsection (1) of section 72- there we
 C,judicature-supreme-court-additional-powers-of-registrar-act,1,73,internal,judicature-supreme-court-additional-powers-of-registrar-act,30,,9,0.778,**1.** (a) Applications under section 30 of the Ju
-C,judicature-supreme-court-additional-powers-of-registrar-act,1,73,internal,judicature-supreme-court-additional-powers-of-registrar-act,41,,9,0.778,mmons. (b) Applications under section 41 of the Ju
 C,judicature-supreme-court-additional-powers-of-registrar-act,1,73,internal,judicature-supreme-court-additional-powers-of-registrar-act,42,,9,0.778,isdiction. Applications under section 42 of the Ju
 C,judicature-supreme-court-additional-powers-of-registrar-act,1,73,internal,judicature-supreme-court-additional-powers-of-registrar-act,44,,9,0.778,ction. (d) Applicdtions under section 44 of the Ju
 C,judicature-supreme-court-additional-powers-of-registrar-act,1,73,internal,judicature-supreme-court-additional-powers-of-registrar-act,45,,9,0.778,"ction. (e) Applications under sections 45. 46, 47, "
@@ -519,16 +471,12 @@ C,judicature-supreme-court-additional-powers-of-registrar-act,1,73,internal,judi
 C,judicature-supreme-court-additional-powers-of-registrar-act,1,73,internal,judicature-supreme-court-additional-powers-of-registrar-act,621,,9,0.778,e) Law. @) Applications under section 621 of the Ju
 C,judicature-supreme-court-additional-powers-of-registrar-act,4,177,internal,judicature-supreme-court-additional-powers-of-registrar-act,54,,9,0.778,order. (c) Applications under section 54 of the m 
 C,judicature-supreme-court-additional-powers-of-registrar-act,4,177,internal,judicature-supreme-court-additional-powers-of-registrar-act,37,,9,0.778,t. The making of orders under section 37 of the Ba
-C,kingston-and-st-andrew-building-act,24,271,internal,kingston-and-st-andrew-building-act,25,,84,0.821,"Act, or the regulations under section 25, shall be"
-C,kingston-and-st-andrew-corporation-act,35,1278,internal,kingston-and-st-andrew-corporation-act,113A,,289,0.789,"f this Act, the provisions of sections 108, 109, 110, 112, 113, 113A and of th"
-C,kingston-and-st-andrew-corporation-act,2,1280,internal,kingston-and-st-andrew-corporation-act,113A,,289,0.789,ion 109 and subsection (2) of section 113A shall tak
-C,kingston-and-st-andrew-corporation-act,2,1280,internal,kingston-and-st-andrew-corporation-act,113A,,289,0.789,ion 109 and subsection (4) of section 113A shall tak
-C,kingston-and-st-andrew-corporation-act,61,1976,internal,kingston-and-st-andrew-corporation-act,50,,289,0.789,nder subsection (2) or (3) of section 50 to take a
-C,kingston-and-st-andrew-corporation-act,63,2222,internal,kingston-and-st-andrew-corporation-act,421,,289,0.789,raph (a) of subsection (2) of section 4211969 *3rd 
-C,kingston-and-st-andrew-corporation-act,73,2472,internal,kingston-and-st-andrew-corporation-act,72,,289,0.789,n (1) or of subsection (2) of section 72 shall for
-C,kingston-and-st-andrew-corporation-act,75,2496,internal,kingston-and-st-andrew-corporation-act,76,,289,0.789,ovisions of subsection (3) of section 76 shall app
-C,kingston-and-st-andrew-corporation-act,75,2496,internal,kingston-and-st-andrew-corporation-act,76,,289,0.789,ovisions of subsection (3) of section 76 shall app
-C,kingston-and-st-andrew-corporation-act,95,2738,internal,kingston-and-st-andrew-corporation-act,94,,289,0.789," the misdemeanours defined in section 94, committe"
+C,kingston-and-st-andrew-corporation-act,35,1278,internal,kingston-and-st-andrew-corporation-act,113A,,289,0.792,"f this Act, the provisions of sections 108, 109, 110, 112, 113, 113A and of th"
+C,kingston-and-st-andrew-corporation-act,2,1280,internal,kingston-and-st-andrew-corporation-act,113A,,289,0.792,ion 109 and subsection (2) of section 113A shall tak
+C,kingston-and-st-andrew-corporation-act,2,1280,internal,kingston-and-st-andrew-corporation-act,113A,,289,0.792,ion 109 and subsection (4) of section 113A shall tak
+C,kingston-and-st-andrew-corporation-act,61,1976,internal,kingston-and-st-andrew-corporation-act,50,,289,0.792,nder subsection (2) or (3) of section 50 to take a
+C,kingston-and-st-andrew-corporation-act,73,2472,internal,kingston-and-st-andrew-corporation-act,72,,289,0.792,n (1) or of subsection (2) of section 72 shall for
+C,kingston-and-st-andrew-corporation-act,95,2738,internal,kingston-and-st-andrew-corporation-act,94,,289,0.792," the misdemeanours defined in section 94, committe"
 C,law-revision-act,8,20,internal,law-revision-act,6,,14,0.5,pursuant to subsection (3) of section 6 in the la
 C,law-revision-act,10,72,internal,law-revision-act,6,,14,0.5, under and in accordance with section 6 the inclu
 C,law-revision-act,14,232,internal,law-revision-act,3,,14,0.5,entioned in subsection (3) of section 3 shall be 
@@ -555,16 +503,15 @@ C,municipalities-act,5,109,internal,municipalities-act,167,,18,0.333,o be made o
 C,municipalities-act,5,109,internal,municipalities-act,168,,18,0.333,(Payment of licence fee); (n) section 168 (Licences
 C,municipalities-act,5,109,internal,municipalities-act,169,,18,0.333,o operation of this Act); (o) section 169 (Licensed
 C,municipalities-act,5,109,internal,municipalities-act,170,,18,0.333,or sale of edible roots); (p) section 170 (Licences
-C,municipalities-act,5,109,internal,municipalities-act,171,,18,0.333," etc., subject to rules); (q) section 171 (By whom "
 C,municipalities-act,5,109,internal,municipalities-act,172,,18,0.333, such licensed premises); (r) section 172 (Penalty)
 C,municipalities-act,5,109,internal,municipalities-act,183,,18,0.333,r) section 172 (Penalty); (s) section 183 (Vesting 
 C,municipalities-act,5,109,internal,municipalities-act,187,,18,0.333,i 184 (May Pen Cemetery); (1) section 187 (Vesting 
 C,municipalities-act,5,109,internal,municipalities-act,192,,18,0.333,"or- (14) poration, etc.); (v) section 192 (Regulati"
 C,municipalities-act,5,109,internal,municipalities-act,22,,18,0.333,shall remain in force); ( w ) section 22 1 (Prepar
 C,municipalities-act,5,109,internal,municipalities-act,232,,18,0.333,on of municipal schemes); (x) section 232 (Transfer
-C,mutual-assistance-criminal-matters-act,15,333,internal,mutual-assistance-criminal-matters-act,22,,34,0.765,ficial records referred to in section 22) or other
-C,mutual-assistance-criminal-matters-act,15,333,internal,mutual-assistance-criminal-matters-act,22,,34,0.765,"ubsection (a) may, subject to section 22, order an"
-C,mutual-assistance-criminal-matters-act,21,503,internal,mutual-assistance-criminal-matters-act,20,,34,0.765,"n to a request referred to in section 20, to give "
+C,mutual-assistance-criminal-matters-act,15,333,internal,mutual-assistance-criminal-matters-act,22,,34,0.824,ficial records referred to in section 22) or other
+C,mutual-assistance-criminal-matters-act,15,333,internal,mutual-assistance-criminal-matters-act,22,,34,0.824,"ubsection (a) may, subject to section 22, order an"
+C,mutual-assistance-criminal-matters-act,21,503,internal,mutual-assistance-criminal-matters-act,20,,34,0.824,"n to a request referred to in section 20, to give "
 C,national-housing-trust-act,11,177,internal,national-housing-trust-act,13,,39,0.872,"contributions. (9) Subject to section 13, contribu"
 C,national-housing-trust-act,19,273,internal,national-housing-trust-act,22,,39,0.872,ccordance with 3412004 *S. 2* section 22. (2) For 
 C,national-housing-trust-act,21,303,internal,national-housing-trust-act,22,,39,0.872,"on 21 or benefits pursuant to section 22, payment "
@@ -575,7 +522,6 @@ C,national-insurance-act,57,71,internal,national-insurance-act,28,,70,0.686,esig
 C,national-insurance-act,57,71,internal,national-insurance-act,28,,70,0.686,"bunal constituted pursuant to section 28; ""loss of"
 C,national-insurance-act,57,71,internal,national-insurance-act,10A,,70,0.686,"the meaning assigned to it by section 10A, “stamp c"
 C,national-insurance-act,57,71,internal,national-insurance-act,7,,70,0.686,ed to it by subsection (2) of section 7; “wages” 
-C,national-insurance-act,57,71,internal,national-insurance-act,21,,70,0.686, payable to a man pursuant to section 21 in respec
 C,national-insurance-act,3,203,internal,national-insurance-act,7,,70,0.686,"raph (c) of subsection (1) of section 7, shall be"
 C,national-insurance-act,3,203,internal,national-insurance-act,7,,70,0.686,sured persons as specified in section 7. (3) The 
 C,national-insurance-act,15,657,internal,national-insurance-act,16,,70,0.686,nt pension in accordance with section 16; and for 
@@ -604,7 +550,6 @@ C,offences-against-the-person-act,3A,215,internal,offences-against-the-person-ac
 C,offences-against-the-person-act,3A,215,internal,offences-against-the-person-act,2,1,85,0.788,"n, s.4. murder falling within section 2(1) shall be "
 C,offences-against-the-person-act,3A,215,internal,offences-against-the-person-act,2,2,85,0.788,ce from murder falling within section 2(2). (3) Wher
 C,offences-against-the-person-act,3A,215,internal,offences-against-the-person-act,2,l,85,0.788,of murder- (a) falling within section 2(l)(a) to 0; and (b) 
-C,offences-against-the-person-act,3A,215,internal,offences-against-the-person-act,0,,85,0.788,of murder- (a) falling within section 2(l)(a) to 0; and (b) 
 C,offences-against-the-person-act,3A,215,internal,offences-against-the-person-act,2,2,85,0.788,"ilty of murder falling within section 2(2), the Cour"
 C,offences-against-the-person-act,3A,215,internal,offences-against-the-person-act,2,1,85,0.788,"ection, murder falling within section 2(1) shall not"
 C,offences-against-the-person-act,3A,215,internal,offences-against-the-person-act,2,2,85,0.788,e fi-om murder falling within section 2(2). 
@@ -612,9 +557,6 @@ C,pensions-parochial-officers-act,15,23,internal,pensions-parochial-officers-act
 C,pensions-parochial-officers-act,17,51,internal,pensions-parochial-officers-act,7,,21,0.524, (i) (d) of subsection (1) of section 7; “emolume
 C,pensions-parochial-officers-act,17,51,internal,pensions-parochial-officers-act,7,,21,0.524, (i) (d) of subsection (1) of section 7 and had e
 C,pensions-parochial-officers-act,17,51,internal,pensions-parochial-officers-act,7,,21,0.524,h (i) (4 of subsection (1) of section 7 and had e
-C,pensions-prime-minister-act,2,23,internal,pensions-prime-minister-act,5,,8,0.625,ring* (5) For the purposes of section 5 or 6 of this Act or 16 or 
-C,pensions-prime-minister-act,6,199,internal,pensions-prime-minister-act,5,,8,0.625,"raph (a) of subsection (1) of section 5, if a pen"
-C,pensions-prime-minister-act,6,199,internal,pensions-prime-minister-act,5,,8,0.625,raph (a) of subsection (1) of section 5 in respec
 C,pensions-superannuation-funds-and-retirement-schemes-act,14,163,internal,pensions-superannuation-funds-and-retirement-schemes-act,9,1,58,0.741,"egistered under of retirement section 9 (1) (a), the admi"
 C,pensions-superannuation-funds-and-retirement-schemes-act,14,163,internal,pensions-superannuation-funds-and-retirement-schemes-act,7,1,58,0.741,ministrator is licensed under section 7 (1) scheme. (
 C,pensions-superannuation-funds-and-retirement-schemes-act,14,163,internal,pensions-superannuation-funds-and-retirement-schemes-act,8,1,58,0.741,ent manager is licensed under section 8 (1) (a) and the M
@@ -623,90 +565,73 @@ C,pensions-superannuation-funds-and-retirement-schemes-act,18,233,internal,pensi
 C,pensions-superannuation-funds-and-retirement-schemes-act,18,233,internal,pensions-superannuation-funds-and-retirement-schemes-act,8,2,58,0.741,of the persons referred to in section 7 (1) (a) or 8 (2) (a) or the pe
 C,pensions-superannuation-funds-and-retirement-schemes-act,18,233,internal,pensions-superannuation-funds-and-retirement-schemes-act,9,1,58,0.741," or the person referred to in section 9(1 )(a), no lmger"
 C,pensions-superannuation-funds-and-retirement-schemes-act,18,233,internal,pensions-superannuation-funds-and-retirement-schemes-act,7,3,58,0.741,ies the criteria specified in section 7(3) and that 
-C,pensions-superannuation-funds-and-retirement-schemes-act,21,311,internal,pensions-superannuation-funds-and-retirement-schemes-act,11,7,58,0.741," Surrender of cancelled under section 11 (7) (c), 18 or 20 shall be "
 C,pensions-superannuation-funds-and-retirement-schemes-act,27,411,internal,pensions-superannuation-funds-and-retirement-schemes-act,13,2,58,0.741,sfy the criteria specified in section 13(2) or its re
-C,pensions-superannuation-funds-and-retirement-schemes-act,32,537,internal,pensions-superannuation-funds-and-retirement-schemes-act,31,a,58,0.741, the liabilities specified in section 31 (a) to V) any
-C,pensions-superannuation-funds-and-retirement-schemes-act,51,711,internal,pensions-superannuation-funds-and-retirement-schemes-act,11,9,58,0.741,o notify the Commission under section 11 (9) of a pers
 C,praedial-larceny-prevention-act,20,377,internal,praedial-larceny-prevention-act,48,,25,0.84,"e Larceny Act Simple larceny. sections 5 , 6, 7, 8, 13, 48, Larceny "
-C,proceeds-of-crime-act,5,131,internal,proceeds-of-crime-act,52,,135,0.659,tted to the Court pursuant to section 52 (committa
-C,proceeds-of-crime-act,5,131,internal,proceeds-of-crime-act,1,,135,0.659,"rovisions of this section and sections 6,7, 8 and 1 1. (4) In"
-C,proceeds-of-crime-act,13,439,internal,proceeds-of-crime-act,12,,135,0.659,ithin the time required under section 12- (a) that
-C,proceeds-of-crime-act,13,439,internal,proceeds-of-crime-act,12,,135,0.659, is required to be paid under section 12; and (b) 
-C,proceeds-of-crime-act,13,439,internal,proceeds-of-crime-act,12,,135,0.659, as required to be paid under section 12 if- (a) a
-C,proceeds-of-crime-act,13,439,internal,proceeds-of-crime-act,12,4,135,0.659,plication has been made under section 12(4); (b) the 
-C,proceeds-of-crime-act,17,559,internal,proceeds-of-crime-act,20,,135,0.659,"ority; or (b) in pursuance of section 20, 21 or 22, the enfo"
-C,proceeds-of-crime-act,21,717,internal,proceeds-of-crime-act,20,6,135,0.659, a ) the matters specified in section 20(6)(a) to (c); a
-C,proceeds-of-crime-act,21,717,internal,proceeds-of-crime-act,20,8,135,0.659,is the date found by applying section 20(8) (b). *Reconsi
-C,proceeds-of-crime-act,22,791,internal,proceeds-of-crime-act,20,8,135,0.659,is the date found by applying section 20(8)(b). *Varia'i
-C,proceeds-of-crime-act,23,879,internal,proceeds-of-crime-act,4,,135,0.659,or a receiver appointed under section 4 1 applies
-C,proceeds-of-crime-act,26,977,internal,proceeds-of-crime-act,52,,135,0.659,tted to the Court pursuant to section 52 (committa
-C,proceeds-of-crime-act,29,1073,internal,proceeds-of-crime-act,20,,135,0.659, order or decision made under section 20 (reconsid
-C,proceeds-of-crime-act,31,1129,internal,proceeds-of-crime-act,20,,135,0.659,"has made an application under section 5, 20, 21, 26 or 27, which ha"
-C,proceeds-of-crime-act,31,1129,internal,proceeds-of-crime-act,35,,135,0.659,; or (iii) on an appeal under section 35; (b) hear
-C,proceeds-of-crime-act,47,1455,internal,proceeds-of-crime-act,4,,135,0.659,1) A receiver appointed under section 4 1 may app
-C,proceeds-of-crime-act,48,1465,internal,proceeds-of-crime-act,32,,135,0.659,tion that was satisfied under section 32 for the m
-C,proceeds-of-crime-act,48,1465,internal,proceeds-of-crime-act,12,,135,0.659,"der, any period allowed under section 12 for payme"
-C,proceeds-of-crime-act,55,1597,internal,proceeds-of-crime-act,66,,135,0.659," scheme within the meaning of sections 64 to 66; ""authori"
-C,proceeds-of-crime-act,55,1597,internal,proceeds-of-crime-act,84,,135,0.659, construed in accordance with sections 84 ro 89; *b
-C,proceeds-of-crime-act,55,1597,internal,proceeds-of-crime-act,71,,135,0.659,"e of any of the provisions of sections 57 to 71, the pers"
-C,proceeds-of-crime-act,58,1723,internal,proceeds-of-crime-act,66,,135,0.659,f this section are subject to sections 61 to 66 and any c
-C,proceeds-of-crime-act,58,1723,internal,proceeds-of-crime-act,9,3,135,0.659,wn; and (b) the provisions of section 9(3) to (5) sh
-C,proceeds-of-crime-act,58,1723,internal,proceeds-of-crime-act,9,4,135,0.659, directions given pursuant to section 9(4) shall pro
-C,proceeds-of-crime-act,63,1865,internal,proceeds-of-crime-act,62,,135,0.659,) there is no agreement under section 62; and prop
-C,proceeds-of-crime-act,64,1907,internal,proceeds-of-crime-act,66,,135,0.659," by virtue of this section or section 65 or 66, in respe"
-C,proceeds-of-crime-act,69,1993,internal,proceeds-of-crime-act,80,,135,0.659,rting on an application under section 80 (appeal a
-C,proceeds-of-crime-act,73,2061,internal,proceeds-of-crime-act,75,,135,0.659,o cash is seized by virtue of section 75; or that 
-C,proceeds-of-crime-act,73,2061,internal,proceeds-of-crime-act,75,2,135,0.659,"the case of cash seized under section 75(2), the Cour"
-C,proceeds-of-crime-act,77,2095,internal,proceeds-of-crime-act,76,,135,0.659, Where cash is detained under section 76 for more 
-C,proceeds-of-crime-act,77,2095,internal,proceeds-of-crime-act,75,2,135,0.659,the case of cash seized under section 75(2) and dctai
-C,proceeds-of-crime-act,77,2095,internal,proceeds-of-crime-act,76,,135,0.659,"tion 75(2) and dctained under section 76, the auth"
-C,proceeds-of-crime-act,77,2095,internal,proceeds-of-crime-act,76,,135,0.659,sh is detained under detained section 76. cash. (2
-C,proceeds-of-crime-act,77,2095,internal,proceeds-of-crime-act,76,,135,0.659,"eized, that the conditions in section 76 for the d"
-C,proceeds-of-crime-act,79,2117,internal,proceeds-of-crime-act,76,,135,0.659," While cash is detained under section 76, the Forf"
-C,proceeds-of-crime-act,81,2143,internal,proceeds-of-crime-act,80,2,135,0.659,nd of the period specified in section 80(2) within wh
-C,proceeds-of-crime-act,81,2143,internal,proceeds-of-crime-act,138,,135,0.659,f. (3) Regulations made under section 138 may provi
-C,proceeds-of-crime-act,82,2155,internal,proceeds-of-crime-act,76,,135,0.659,e course of proceedings under section 76 or 79 or at any
-C,proceeds-of-crime-act,82,2155,internal,proceeds-of-crime-act,76,,135,0.659,isfied that the conditions in section 76 for the d
-C,proceeds-of-crime-act,88,2235,internal,proceeds-of-crime-act,33,,135,0.659,applies to the property under section 33; or (b) a
-C,proceeds-of-crime-act,90,2285,internal,proceeds-of-crime-act,76,,135,0.659,applies may not be made under section 76 unless th
-C,proceeds-of-crime-act,95,2337,internal,proceeds-of-crime-act,94,,135,0.659,ce of a disclosure made under section 94; and (c) 
-C,proceeds-of-crime-act,95,2337,internal,proceeds-of-crime-act,102,,135,0.659,ion by regulations made under section 102. *Nondisc
-C,proceeds-of-crime-act,95,2337,internal,proceeds-of-crime-act,100,,135,0.659,ce of a disclosure made under section 100; and (c) 
-C,proceeds-of-crime-act,95,2337,internal,proceeds-of-crime-act,102,,135,0.659,ion by regulations made under section 102. 
-C,proceeds-of-crime-act,97,2375,internal,proceeds-of-crime-act,100,,135,0.659,t a disclosure falling within section 100 has been 
-C,proceeds-of-crime-act,98,2407,internal,proceeds-of-crime-act,92,,135,0.659, who commits an offence under section 92 93 is lia
-C,proceeds-of-crime-act,98,2407,internal,proceeds-of-crime-act,94,,135,0.659," who commits an offence under section 94, 96 or 97 is liable"
-C,proceeds-of-crime-act,98,2407,internal,proceeds-of-crime-act,96,,135,0.659," who commits an offence under section 94, 96 or 97 is liable"
-C,proceeds-of-crime-act,99,2433,internal,proceeds-of-crime-act,76,,135,0.659,"in question is detained under section 76; ""documen"
-C,proceeds-of-crime-act,108,2635,internal,proceeds-of-crime-act,1,,135,0.659,"tion. (7) In this section and section 1 10- ""elec"
-C,proceeds-of-crime-act,113,2879,internal,proceeds-of-crime-act,112,1,135,0.659,secution for an offence under section 112 (1) or (3); (
-C,proceeds-of-crime-act,115,2915,internal,proceeds-of-crime-act,1,,135,0.659," purposes of this section and section 1 1 6, an a"
-C,proceeds-of-crime-act,118,3039,internal,proceeds-of-crime-act,109,4,135,0.659,igible. (5) The provisions of sections 109(4) to (7) an
-C,proceeds-of-crime-act,119,3079,internal,proceeds-of-crime-act,12,,135,0.659,the requirements specified in section 12 1 for the
-C,proceeds-of-crime-act,119,3079,internal,proceeds-of-crime-act,92,,135,0.659, constitutes an offence under section 92 or 93; or has b
-C,proceeds-of-crime-act,119,3079,internal,proceeds-of-crime-act,93,,135,0.659, constitutes an offence under section 92 or 93; or has b
-C,proceeds-of-crime-act,129,3355,internal,proceeds-of-crime-act,33,,135,0.659,owers conferred on a court by sections 33 to 50 and the p
-C,proceeds-of-crime-act,129,3355,internal,proceeds-of-crime-act,50,,135,0.659,owers conferred on a court by sections 33 to 50 and the p
-C,proceeds-of-crime-act,131,3395,internal,proceeds-of-crime-act,1,,135,0.659,"any transaction avoided under section 1 1 1, 1 12"
-C,proceeds-of-crime-act,132,3405,internal,proceeds-of-crime-act,33,,135,0.659,owers conferred on a court by sections 33 to 50; and (b) 
-C,proceeds-of-crime-act,132,3405,internal,proceeds-of-crime-act,50,,135,0.659,owers conferred on a court by sections 33 to 50; and (b) 
-C,proceeds-of-crime-act,134,3457,internal,proceeds-of-crime-act,32,,135,0.659,owers conferred on a court by sections 32 to 49; (b) the 
-C,proceeds-of-crime-act,134,3457,internal,proceeds-of-crime-act,49,,135,0.659,owers conferred on a court by sections 32 to 49; (b) the 
+C,proceeds-of-crime-act,5,131,internal,proceeds-of-crime-act,52,,135,0.696,tted to the Court pursuant to section 52 (committa
+C,proceeds-of-crime-act,13,439,internal,proceeds-of-crime-act,12,,135,0.696,ithin the time required under section 12- (a) that
+C,proceeds-of-crime-act,13,439,internal,proceeds-of-crime-act,12,,135,0.696, is required to be paid under section 12; and (b) 
+C,proceeds-of-crime-act,13,439,internal,proceeds-of-crime-act,12,,135,0.696, as required to be paid under section 12 if- (a) a
+C,proceeds-of-crime-act,13,439,internal,proceeds-of-crime-act,12,4,135,0.696,plication has been made under section 12(4); (b) the 
+C,proceeds-of-crime-act,17,559,internal,proceeds-of-crime-act,20,,135,0.696,"ority; or (b) in pursuance of section 20, 21 or 22, the enfo"
+C,proceeds-of-crime-act,21,717,internal,proceeds-of-crime-act,20,6,135,0.696, a ) the matters specified in section 20(6)(a) to (c); a
+C,proceeds-of-crime-act,21,717,internal,proceeds-of-crime-act,20,8,135,0.696,is the date found by applying section 20(8) (b). *Reconsi
+C,proceeds-of-crime-act,22,791,internal,proceeds-of-crime-act,20,8,135,0.696,is the date found by applying section 20(8)(b). *Varia'i
+C,proceeds-of-crime-act,26,977,internal,proceeds-of-crime-act,52,,135,0.696,tted to the Court pursuant to section 52 (committa
+C,proceeds-of-crime-act,29,1073,internal,proceeds-of-crime-act,20,,135,0.696, order or decision made under section 20 (reconsid
+C,proceeds-of-crime-act,31,1129,internal,proceeds-of-crime-act,20,,135,0.696,"has made an application under section 5, 20, 21, 26 or 27, which ha"
+C,proceeds-of-crime-act,31,1129,internal,proceeds-of-crime-act,35,,135,0.696,; or (iii) on an appeal under section 35; (b) hear
+C,proceeds-of-crime-act,48,1465,internal,proceeds-of-crime-act,32,,135,0.696,tion that was satisfied under section 32 for the m
+C,proceeds-of-crime-act,48,1465,internal,proceeds-of-crime-act,12,,135,0.696,"der, any period allowed under section 12 for payme"
+C,proceeds-of-crime-act,55,1597,internal,proceeds-of-crime-act,66,,135,0.696," scheme within the meaning of sections 64 to 66; ""authori"
+C,proceeds-of-crime-act,55,1597,internal,proceeds-of-crime-act,84,,135,0.696, construed in accordance with sections 84 ro 89; *b
+C,proceeds-of-crime-act,58,1723,internal,proceeds-of-crime-act,66,,135,0.696,f this section are subject to sections 61 to 66 and any c
+C,proceeds-of-crime-act,63,1865,internal,proceeds-of-crime-act,62,,135,0.696,) there is no agreement under section 62; and prop
+C,proceeds-of-crime-act,64,1907,internal,proceeds-of-crime-act,66,,135,0.696," by virtue of this section or section 65 or 66, in respe"
+C,proceeds-of-crime-act,69,1993,internal,proceeds-of-crime-act,80,,135,0.696,rting on an application under section 80 (appeal a
+C,proceeds-of-crime-act,73,2061,internal,proceeds-of-crime-act,75,,135,0.696,o cash is seized by virtue of section 75; or that 
+C,proceeds-of-crime-act,73,2061,internal,proceeds-of-crime-act,75,2,135,0.696,"the case of cash seized under section 75(2), the Cour"
+C,proceeds-of-crime-act,77,2095,internal,proceeds-of-crime-act,76,,135,0.696, Where cash is detained under section 76 for more 
+C,proceeds-of-crime-act,77,2095,internal,proceeds-of-crime-act,75,2,135,0.696,the case of cash seized under section 75(2) and dctai
+C,proceeds-of-crime-act,77,2095,internal,proceeds-of-crime-act,76,,135,0.696,"tion 75(2) and dctained under section 76, the auth"
+C,proceeds-of-crime-act,77,2095,internal,proceeds-of-crime-act,76,,135,0.696,sh is detained under detained section 76. cash. (2
+C,proceeds-of-crime-act,77,2095,internal,proceeds-of-crime-act,76,,135,0.696,"eized, that the conditions in section 76 for the d"
+C,proceeds-of-crime-act,79,2117,internal,proceeds-of-crime-act,76,,135,0.696," While cash is detained under section 76, the Forf"
+C,proceeds-of-crime-act,81,2143,internal,proceeds-of-crime-act,80,2,135,0.696,nd of the period specified in section 80(2) within wh
+C,proceeds-of-crime-act,81,2143,internal,proceeds-of-crime-act,138,,135,0.696,f. (3) Regulations made under section 138 may provi
+C,proceeds-of-crime-act,82,2155,internal,proceeds-of-crime-act,76,,135,0.696,e course of proceedings under section 76 or 79 or at any
+C,proceeds-of-crime-act,82,2155,internal,proceeds-of-crime-act,76,,135,0.696,isfied that the conditions in section 76 for the d
+C,proceeds-of-crime-act,88,2235,internal,proceeds-of-crime-act,33,,135,0.696,applies to the property under section 33; or (b) a
+C,proceeds-of-crime-act,90,2285,internal,proceeds-of-crime-act,76,,135,0.696,applies may not be made under section 76 unless th
+C,proceeds-of-crime-act,95,2337,internal,proceeds-of-crime-act,94,,135,0.696,ce of a disclosure made under section 94; and (c) 
+C,proceeds-of-crime-act,95,2337,internal,proceeds-of-crime-act,102,,135,0.696,ion by regulations made under section 102. *Nondisc
+C,proceeds-of-crime-act,95,2337,internal,proceeds-of-crime-act,100,,135,0.696,ce of a disclosure made under section 100; and (c) 
+C,proceeds-of-crime-act,95,2337,internal,proceeds-of-crime-act,102,,135,0.696,ion by regulations made under section 102. 
+C,proceeds-of-crime-act,97,2375,internal,proceeds-of-crime-act,100,,135,0.696,t a disclosure falling within section 100 has been 
+C,proceeds-of-crime-act,98,2407,internal,proceeds-of-crime-act,92,,135,0.696, who commits an offence under section 92 93 is lia
+C,proceeds-of-crime-act,98,2407,internal,proceeds-of-crime-act,94,,135,0.696," who commits an offence under section 94, 96 or 97 is liable"
+C,proceeds-of-crime-act,98,2407,internal,proceeds-of-crime-act,96,,135,0.696," who commits an offence under section 94, 96 or 97 is liable"
+C,proceeds-of-crime-act,99,2433,internal,proceeds-of-crime-act,76,,135,0.696,"in question is detained under section 76; ""documen"
+C,proceeds-of-crime-act,113,2879,internal,proceeds-of-crime-act,112,1,135,0.696,secution for an offence under section 112 (1) or (3); (
+C,proceeds-of-crime-act,118,3039,internal,proceeds-of-crime-act,109,4,135,0.696,igible. (5) The provisions of sections 109(4) to (7) an
+C,proceeds-of-crime-act,119,3079,internal,proceeds-of-crime-act,12,,135,0.696,the requirements specified in section 12 1 for the
+C,proceeds-of-crime-act,119,3079,internal,proceeds-of-crime-act,92,,135,0.696, constitutes an offence under section 92 or 93; or has b
+C,proceeds-of-crime-act,119,3079,internal,proceeds-of-crime-act,93,,135,0.696, constitutes an offence under section 92 or 93; or has b
+C,proceeds-of-crime-act,129,3355,internal,proceeds-of-crime-act,33,,135,0.696,owers conferred on a court by sections 33 to 50 and the p
+C,proceeds-of-crime-act,129,3355,internal,proceeds-of-crime-act,50,,135,0.696,owers conferred on a court by sections 33 to 50 and the p
+C,proceeds-of-crime-act,132,3405,internal,proceeds-of-crime-act,33,,135,0.696,owers conferred on a court by sections 33 to 50; and (b) 
+C,proceeds-of-crime-act,132,3405,internal,proceeds-of-crime-act,50,,135,0.696,owers conferred on a court by sections 33 to 50; and (b) 
+C,proceeds-of-crime-act,134,3457,internal,proceeds-of-crime-act,32,,135,0.696,owers conferred on a court by sections 32 to 49; (b) the 
+C,proceeds-of-crime-act,134,3457,internal,proceeds-of-crime-act,49,,135,0.696,owers conferred on a court by sections 32 to 49; (b) the 
 C,professional-engineers-registration-act,2,91,internal,professional-engineers-registration-act,14A,,24,0.792,"pursuant to subsection (1) of section 14A; ""registe"
-C,quarries-control-act,19,29,internal,quarries-control-act,18,,28,0.286,ction under subsection (1) of section 18 is dissat
-C,quarries-control-act,19,29,internal,quarries-control-act,18,,28,0.286,erson under subsection (3) of section 18. (2) Save
-C,quarries-control-act,19,29,internal,quarries-control-act,15,,28,0.286,or a return as required under section 15 or a supp
-C,quarries-control-act,20B,165,internal,quarries-control-act,14,,28,0.286,"rterly period as specified in section 14, shall pa"
-C,quarries-control-act,20B,165,internal,quarries-control-act,15,,28,0.286, return to be delivered under section 15 is liable
-C,quarries-control-act,20B,165,internal,quarries-control-act,16,,28,0.286,"tice of assessment made under section 16 shall, if"
-C,quarries-control-act,23,219,internal,quarries-control-act,14,,28,0.286,ve as otherwise prescribed by sections 14 and 17 may be en
-C,quarries-control-act,23,219,internal,quarries-control-act,17,,28,0.286,ve as otherwise prescribed by sections 14 and 17 may be en
-C,quarries-control-act,28,249,internal,quarries-control-act,20,,28,0.286,fficer or person specified in section 20 finds in 
-C,registration-strata-titles-act,5,211,internal,registration-strata-titles-act,5A,,65,0.538,"TM TA TITLES) accordance with section 5A, it may d"
-C,registration-strata-titles-act,5,211,internal,registration-strata-titles-act,5A,2,65,0.538,able steps in accordance with section 5A(2) for the p
-C,registration-strata-titles-act,5D,329,internal,registration-strata-titles-act,5C,4,65,0.538,"ration of a certificate under section 5C(4), and in a"
-C,registration-strata-titles-act,15A,581,internal,registration-strata-titles-act,5A,,65,0.538,"yment under subsection (6) of section 5A, shall no"
-C,registration-strata-titles-act,15A,581,internal,registration-strata-titles-act,5A,,65,0.538,"pursuant to subsection (6) of section 5A, the Trib"
+C,quarries-control-act,19,29,internal,quarries-control-act,18,,28,0.321,ction under subsection (1) of section 18 is dissat
+C,quarries-control-act,19,29,internal,quarries-control-act,18,,28,0.321,erson under subsection (3) of section 18. (2) Save
+C,quarries-control-act,19,29,internal,quarries-control-act,15,,28,0.321,or a return as required under section 15 or a supp
+C,quarries-control-act,21,185,internal,quarries-control-act,14,,28,0.321,"rterly period as specified in section 14, shall pa"
+C,quarries-control-act,21,185,internal,quarries-control-act,15,,28,0.321, return to be delivered under section 15 is liable
+C,quarries-control-act,21,185,internal,quarries-control-act,16,,28,0.321,"tice of assessment made under section 16 shall, if"
+C,quarries-control-act,23,219,internal,quarries-control-act,14,,28,0.321,ve as otherwise prescribed by sections 14 and 17 may be en
+C,quarries-control-act,23,219,internal,quarries-control-act,17,,28,0.321,ve as otherwise prescribed by sections 14 and 17 may be en
+C,quarries-control-act,28,249,internal,quarries-control-act,20,,28,0.321,fficer or person specified in section 20 finds in 
 C,rent-restriction-act,36,1133,internal,rent-restriction-act,213,,37,0.892, respect of execution made by sections 213 to 247 (both inc
 C,rent-restriction-act,36,1133,internal,rent-restriction-act,247,,37,0.892, respect of execution made by sections 213 to 247 (both inc
 C,representation-of-the-people-act,76,1727,internal,representation-of-the-people-act,75,,118,0.669,n vehicles. the provisions of section 75 and to qu
@@ -715,22 +640,14 @@ C,representation-of-the-people-act,76,1727,internal,representation-of-the-people
 C,representation-of-the-people-act,111,1965,internal,representation-of-the-people-act,105,,118,0.669," Subject to the provisions of sections 105, 106, 107, 108 and 109, no perso"
 C,representation-of-the-people-act,111,1965,internal,representation-of-the-people-act,106,,118,0.669," Subject to the provisions of sections 105, 106, 107, 108 and 109, no perso"
 C,representation-of-the-people-act,111,1965,internal,representation-of-the-people-act,107,,118,0.669," Subject to the provisions of sections 105, 106, 107, 108 and 109, no perso"
+C,representation-of-the-people-act,18,3729,internal,representation-of-the-people-act,113A,,118,0.669,"s voters list, prepared under section 113A in relati"
 C,road-traffic-act,19,717,internal,road-traffic-act,59A,,123,0.886,) or (c) of subsection (4) of section 59A. (2) In a
-C,road-traffic-act,34C,1105,internal,road-traffic-act,34B,,123,0.886,required by a constable under section 34B to underg
-C,road-traffic-act,34C,1105,internal,road-traffic-act,34B,,123,0.886,"breath test carried out under section 34B, it is in"
-C,road-traffic-act,34C,1105,internal,road-traffic-act,34B,,123,0.886,e of the event referred to in section 34B (in r e s
-C,road-traffic-act,34C,1105,internal,road-traffic-act,34B,1,123,0.886,nce of the event mentioned in section 34B (1) (a) unless th
 C,road-traffic-act,34D,1213,internal,road-traffic-act,33E,,123,0.886," purposes of this section and sections 34A, 33E and 34F, where an"
-C,road-traffic-act,34G,1287,internal,road-traffic-act,34B,,123,0.886,prescribed. (2) References in section 34B to provid
 C,road-traffic-act,43A,1495,internal,road-traffic-act,601,,123,0.886, vehicles as specified (c) in section 6011). that i
 C,road-traffic-act,43B,1535,internal,road-traffic-act,60W,,123,0.886,specified in paragraph (a) of section 60W; (iii) an
 C,road-traffic-act,43B,1535,internal,road-traffic-act,60,1,123,0.886,"ecified in paragraph ( 6 ) of section 60(1), shall wo"
 C,road-traffic-act,63,1995,internal,road-traffic-act,62,,123,0.886,y of the classes specified in section 62. *a in la
-C,road-traffic-act,65,2157,internal,road-traffic-act,61,,123,0.886,rdance with subsection (2) of section 61 for a lic
-C,road-traffic-act,72,2299,internal,road-traffic-act,21,,123,0.886,c Appeal TribunaI constituted section 21. *fit ord
-C,road-traffic-act,86,2641,internal,road-traffic-act,21,,123,0.886,"al Tribunal constituted under section 21, and such"
 C,road-traffic-act,93,2737,internal,road-traffic-act,37,,123,0.886,"ns (1) and (3) of section 34, section 37, section "
-C,road-traffic-act,93,2737,internal,road-traffic-act,51,,123,0.886,"e maximum speed of a vehicle, sections 39, 44, 51, 53, 54 and 56, subsecti"
 C,road-traffic-act,114,3007,internal,road-traffic-act,49,,123,0.886,"**114.** The provisions of sections 10, 12, 14, 36, 49 and SO sh"
 C,road-traffic-act,118,3141,internal,road-traffic-act,46,,123,0.886," of para-Duty to graph (i) of section 46 (.1), whe"
 C,securities-act,34,31,internal,securities-act,30,1,58,0.224,pecuniary loss as provided in section 30 (1) shall be 
@@ -739,34 +656,86 @@ C,securities-act,51,315,internal,securities-act,59,,58,0.224,e entered under sec
 C,securities-act,56,397,internal,securities-act,54,,58,0.224,56.** (1) For the purposes of sections 54 and 55- (a) inte
 C,securities-act,58,411,internal,securities-act,59,6,58,0.224, share capital (as defined in section 59 (6) ) of an i
 C,shops-and-offices-act,9,83,internal,shops-and-offices-act,8,,9,0.333,"raph (b) of subsection (I) of section 8, shall, o"
-C,telecommunications-act,11,155,internal,telecommunications-act,1,,73,0.205,mply with the requirements of section 1 1 (1); or
-C,telecommunications-act,11,155,internal,telecommunications-act,10,,73,0.205,e by the Minister pursuant to section 10. *be* *th
-C,telecommunications-act,13,221,internal,telecommunications-act,1,,73,0.205,"n from the Office pursuant to section 1 1 (4), th"
 C,terrorism-prevention-act,22,429,internal,terrorism-prevention-act,2,,26,0.538,r producti~n order made under section 2 1 ; or or
 C,terrorism-prevention-act,26,531,internal,terrorism-prevention-act,27,,26,0.538," the property. (3) Subject to section 27, the prop"
-C,tobacco-industry-regulation-act,3,46,internal,tobacco-industry-regulation-act,4,,8,0.875,er sub- 211975 section (1) of section 4~ and of a
-C,tobacco-industry-regulation-act,5,106,internal,tobacco-industry-regulation-act,29,,8,0.875,ithstanding the provisions of section 29 of Interp
-C,tobacco-industry-regulation-act,5,106,internal,tobacco-industry-regulation-act,29,,8,0.875,"s than those specified in the section 29, so, howe"
-C,tourist-board-act,23,83,internal,tourist-board-act,238,,230,0.104, grant or renew licence under section 238. 2 3 ~ . 
-C,tourist-board-act,230,427,internal,tourist-board-act,24,,230,0.104,"tions (2) (a), (3) and (4) of section 24, if the l"
-C,trade-act,2,71,internal,trade-act,28,,86,0.233,te to which the provisions of section 28 of the In
-C,trade-act,9,243,internal,trade-act,210,,86,0.233,"tation, and the provisions of section 210 of the sa"
-C,trade-marks-act,17,113,internal,trade-marks-act,16,,73,0.575,ing everything required under section 16; and wher
-C,trade-marks-act,20,161,internal,trade-marks-act,5,,73,0.575,"tion, the rights conferred by section 5 are restr"
-C,trade-marks-act,20,161,internal,trade-marks-act,30,,73,0.575, be registered as provided in section 30. (8) Rule
-C,trade-marks-act,28,263,internal,trade-marks-act,33,,73,0.575,"s of an assignee by virtue of section 33, then the"
-C,trade-marks-act,68,639,internal,trade-marks-act,32,,73,0.575,al or articles (as defined in section 32) has been
+C,trade-marks-act,17,113,internal,trade-marks-act,16,,73,0.699,ing everything required under section 16; and wher
+C,trade-marks-act,20,161,internal,trade-marks-act,30,,73,0.699, be registered as provided in section 30. (8) Rule
+C,trade-marks-act,28,263,internal,trade-marks-act,33,,73,0.699,"s of an assignee by virtue of section 33, then the"
+C,trade-marks-act,68,639,internal,trade-marks-act,32,,73,0.699,al or articles (as defined in section 32) has been
+C,trade-marks-act,2,785,internal,trade-marks-act,1,,73,0.699,**2.** Notwithstanding section 1 I ( I ) (
+C,trade-marks-act,2,785,internal,trade-marks-act,23,2,73,0.699,"ive mark, and notwithstanding section 23 (2), an appli"
+C,trade-marks-act,6,815,internal,trade-marks-act,22,,73,0.699,ll proceed in accordance with section 22. 7 . The 
+C,trade-marks-act,12,879,internal,trade-marks-act,1,,73,0.699,igin.* **2.** Notwithstanding section 1 1 ( I ) (
+C,trade-marks-act,3,897,internal,trade-marks-act,23,2,73,0.699,"ion mark, and notwithstanding section 23 (2). an appli"
 C,traffic-court-act,13,141,internal,traffic-court-act,294,,18,0.889,"Appeal, and the provisions of sections 294 to 305 (inclusiv"
 C,traffic-court-act,13,141,internal,traffic-court-act,305,,18,0.889,"Appeal, and the provisions of sections 294 to 305 (inclusiv"
 C,traffic-court-act,14,145,internal,traffic-court-act,135,,18,0.889,s Committee established under section 135 of the Ju
-C,urban-development-corporation-act,7,175,internal,urban-development-corporation-act,8,,27,0.778,y the Corporation pursuant to section 8 for the p
 C,urban-renewal-tax-relief-act,6,23,internal,urban-renewal-tax-relief-act,4,,18,0.722,s an approved developer under section 4 does not 
 C,urban-renewal-tax-relief-act,4A,113,internal,urban-renewal-tax-relief-act,1,,18,0.722, to relief in accordance with section 1 1 or 12 o
 C,urban-renewal-tax-relief-act,4A,113,internal,urban-renewal-tax-relief-act,12,,18,0.722, to relief in accordance with section 12 of the In
 C,urban-renewal-tax-relief-act,18,185,internal,urban-renewal-tax-relief-act,4,,18,0.722,plications for approval under section 4 are to be
-C,wharfage-act,34,332,internal,wharfage-act,35,,40,0.725," %.-(U Every order made under section 35 shall, wi"
-C,wharfage-act,37,370,internal,wharfage-act,35,,40,0.725,id under any order made under section 35 as may be
-C,wharfage-act,37,370,internal,wharfage-act,35,,40,0.725,"rdance with subsection (2) of section 35 as, toget"
+C,wharfage-act,34,332,internal,wharfage-act,35,,40,0.775," %.-(U Every order made under section 35 shall, wi"
+C,wharfage-act,37,370,internal,wharfage-act,35,,40,0.775,id under any order made under section 35 as may be
+C,wharfage-act,37,370,internal,wharfage-act,35,,40,0.775,"rdance with subsection (2) of section 35 as, toget"
 C,witnesses-expenses-act,16,61,internal,witnesses-expenses-act,3,,16,0.312,"um payable to a witness under section 3, such fur"
 C,women-employment-of-act,7,113,internal,women-employment-of-act,3,1,7,0.857,upations set out hereunder to section 3 (1). Baking a
 C,women-employment-of-act,7,113,internal,women-employment-of-act,3,,7,0.857,d the undermentioned trade to section 3 (1 j Pott
+D,aircraft-tokyo-hague-and-montreal-conventions-act,18,435,internal,aircraft-tokyo-hague-and-montreal-conventions-act,41,,29,1.0,prejudice to the operation of section 41 of the Cr
+D,banana-board-act,17,345,internal,banana-board-act,161,,29,1.0,person is employed under this section 1611965 partl
+D,betting-gaming-and-lotteries-act,16,789,internal,betting-gaming-and-lotteries-act,31,,66,0.561,sions of of the section 28 or section 31 of this A
+D,bretton-woods-agreements-act,2,1543,internal,bretton-woods-agreements-act,0,,18,0.667,"wing provisions: Article X11, section 2 (c), 0, (g), and"
+D,broadcasting-and-radio-re-diffusion-act,19,719,internal,broadcasting-and-radio-re-diffusion-act,21,,23,0.826,"given by the Commission under section 20 or 21, the Comm"
+D,broadcasting-and-radio-re-diffusion-act,23,849,internal,broadcasting-and-radio-re-diffusion-act,21,,23,0.826,".* (5) In this section and in section 21, ""broadca"
+D,civil-aviation-act,18,1261,internal,civil-aviation-act,0,,61,0.443,for an aircraft to which this section 0 applies a
+D,corrections-act,64,833,internal,corrections-act,81,,80,0.875,"s made under paragraph (e) of section 81, a sum of"
+D,customs-act,36,160,internal,customs-act,351,,260,0.727,in the time specified in that section 351 1957 S. 3
+D,defence-act,195,2925,internal,defence-act,811,,208,0.928,erred to the said class under section 811969 29; *3
+D,defence-act,202,3061,internal,defence-act,201,,208,0.928,dance under subsection (1) of section 201; or (b) t
+D,defence-act,203,3073,internal,defence-act,201,,208,0.928, Board by notice served under section 201 to call o
+D,defence-act,204,3085,internal,defence-act,201,,208,0.928,"otice under subsection (2) of section 201, shall- ("
+D,defence-act,204,3085,internal,defence-act,201,,208,0.928,"otice under subsection (2) o€ section 201, and his "
+D,employees-share-ownership-plan-act,11,511,internal,employees-share-ownership-plan-act,41,,28,0.786,hat amount. the provisions of section 41 of that A
+D,firearms-act,3,193,internal,firearms-act,41,,52,0.904,other than an offence against section 41) or under
+D,independent-commissions-of-investigations-act,27,768,internal,independent-commissions-of-investigations-act,21,3,38,0.947, the Perjury Act by virtue of section 21(3) of this \
+D,industrial-and-provident-societies-act,6A,335,internal,industrial-and-provident-societies-act,251,,66,0.955,"oses of hearing appeals under sections 6, 8 and 2512010 *S. 6"
+D,jamaica-constitution-order-in-council-1962,6,225,internal,jamaica-constitution-order-in-council-1962,51,,138,0.913,had been made in pursuance of section 51 of the Co
+D,jamaica-constitution-order-in-council-1962,49,2099,internal,jamaica-constitution-order-in-council-1962,121,,138,0.913," (3), (4), (5), (6) or (7) of section 121, sections"
+D,jamaica-constitution-order-in-council-1962,120,3437,internal,jamaica-constitution-order-in-council-1962,121,,138,0.913,ovisions of subsection (1) of section 121 of this C
+D,judicature-supreme-court-additional-powers-of-registrar-act,1,73,internal,judicature-supreme-court-additional-powers-of-registrar-act,41,,9,0.778,mmons. (b) Applications under section 41 of the Ju
+D,justice-protection-act,7,362,internal,justice-protection-act,11,,26,0.962, is signed in accordance with section 11. The Comm
+D,kingston-and-st-andrew-corporation-act,63,2222,internal,kingston-and-st-andrew-corporation-act,421,,289,0.792,raph (a) of subsection (2) of section 4211969 *3rd 
+D,kingston-and-st-andrew-water-supply-act,5,107,internal,kingston-and-st-andrew-water-supply-act,11,,10,0.9,"es Act, with the exception of sections 10, 11, 15, 16, 84: 88, 104 "
+D,kingston-and-st-andrew-water-supply-act,7,119,internal,kingston-and-st-andrew-water-supply-act,11,,10,0.9,"ith this Part save and except sections 10, 11, 84, 88, 90, 91, 92, 93, 101, 103, and 104."
+D,kingston-and-st-andrew-water-supply-act,7,119,internal,kingston-and-st-andrew-water-supply-act,91,,10,0.9,"ith this Part save and except sections 10, 11, 84, 88, 90, 91, 92, 93, 101, 103, and 104."
+D,kingston-and-st-andrew-water-supply-act,7,119,internal,kingston-and-st-andrew-water-supply-act,101,,10,0.9,"ith this Part save and except sections 10, 11, 84, 88, 90, 91, 92, 93, 101, 103, and 104."
+D,kingston-improvements-act,3,259,internal,kingston-improvements-act,91,,74,1.0,"the Lands Clauses Act, except sections 10, 11, 15, 16, 67, 68, 84, 88, 89, 90, 91, 92, 93, 101, 103, 104 and 105, so far a"
+D,kingston-improvements-act,3,259,internal,kingston-improvements-act,101,,74,1.0,"the Lands Clauses Act, except sections 10, 11, 15, 16, 67, 68, 84, 88, 89, 90, 91, 92, 93, 101, 103, 104 and 105, so far a"
+D,leprosy-act,33,440,internal,leprosy-act,11,,37,0.973," with under the provisions of section 11, or remov"
+D,main-roads-act,36,629,internal,main-roads-act,101,,36,1.0," the Lands Clauses Act except sections 10, 11, 12, 13, 14, 15, 16, 84, 88, 101, 104, 105 and excep"
+D,malicious-injuries-to-property-act,23,341,internal,malicious-injuries-to-property-act,421,,59,0.966, of the said offences in this section 4211969 *3rd 
+D,marriage-act,18,319,internal,marriage-act,81,,71,1.0,"to his right of refusal under section 81, by himse"
+D,municipalities-act,5,109,internal,municipalities-act,171,,18,0.333," etc., subject to rules); (q) section 171 (By whom "
+D,national-insurance-act,57,71,internal,national-insurance-act,21,,70,0.686, payable to a man pursuant to section 21 in respec
+D,offences-against-the-person-act,3A,215,internal,offences-against-the-person-act,0,,85,0.788,of murder- (a) falling within section 2(l)(a) to 0; and (b) 
+D,parish-councils-act,27,1025,internal,parish-councils-act,31,,133,0.962,rdance with the provisions of section 31 or of sec
+D,parish-councils-act,34,1349,internal,parish-councils-act,31,,133,0.962,ovisions of subsection (3) of section 31 the presi
+D,parish-councils-act,40,1449,internal,parish-councils-act,31,,133,0.962,"by subsection (1) initials of section 31, he shall"
+D,parishes-water-supply-act,9,245,internal,parishes-water-supply-act,91,,63,1.0,"art fands of this Act, except sections 10, 11, 84, 88, 89, 90, 91, 92, 93, 101, 103, 104 and 105, so far a"
+D,parishes-water-supply-act,9,245,internal,parishes-water-supply-act,101,,63,1.0,"art fands of this Act, except sections 10, 11, 84, 88, 89, 90, 91, 92, 93, 101, 103, 104 and 105, so far a"
+D,parliament-membership-questions-act,3,87,internal,parliament-membership-questions-act,41,,20,1.0,nder subsection (3) or (4) of section 41 of the Co
+D,parliament-membership-questions-act,17,231,internal,parliament-membership-questions-act,41,,20,1.0,with subsection (3) or (4) of section 41 of the Co
+D,pensions-superannuation-funds-and-retirement-schemes-act,21,311,internal,pensions-superannuation-funds-and-retirement-schemes-act,11,7,58,0.741," Surrender of cancelled under section 11 (7) (c), 18 or 20 shall be "
+D,pensions-superannuation-funds-and-retirement-schemes-act,32,537,internal,pensions-superannuation-funds-and-retirement-schemes-act,31,a,58,0.741, the liabilities specified in section 31 (a) to V) any
+D,pensions-superannuation-funds-and-retirement-schemes-act,51,711,internal,pensions-superannuation-funds-and-retirement-schemes-act,11,9,58,0.741,o notify the Commission under section 11 (9) of a pers
+D,proceeds-of-crime-act,55,1597,internal,proceeds-of-crime-act,71,,135,0.696,"e of any of the provisions of sections 57 to 71, the pers"
+D,retiring-allowances-legislative-service-act,8,61,internal,retiring-allowances-legislative-service-act,0,,15,1.0,ected under subsection (2) of section 0 7 b recei
+D,road-traffic-act,65,2157,internal,road-traffic-act,61,,123,0.886,rdance with subsection (2) of section 61 for a lic
+D,road-traffic-act,72,2299,internal,road-traffic-act,21,,123,0.886,c Appeal TribunaI constituted section 21. *fit ord
+D,road-traffic-act,86,2641,internal,road-traffic-act,21,,123,0.886,"al Tribunal constituted under section 21, and such"
+D,road-traffic-act,93,2737,internal,road-traffic-act,51,,123,0.886,"e maximum speed of a vehicle, sections 39, 44, 51, 53, 54 and 56, subsecti"
+D,sexual-offences-act,9,403,internal,sexual-offences-act,0,,41,0.951,commits an offence under this section 0 convictio
+D,shipping-act,244,4759,internal,shipping-act,261,,461,0.98,**244.** Nothing in sections 245 to 261 or in any
+D,shipping-act,259,5019,internal,shipping-act,261,,461,0.98,en extended when permitted by section 261 ; ( b ) i
+D,telegraph-act,2,89,internal,telegraph-act,91,,18,1.0,"porated with this Act, except sections 10, 11,84,88,89,90,91,92,93,101,103,104 and 105, and exce"
+D,telegraph-act,2,89,internal,telegraph-act,101,,18,1.0,"porated with this Act, except sections 10, 11,84,88,89,90,91,92,93,101,103,104 and 105, and exce"
+D,unit-trusts-act,19,665,internal,unit-trusts-act,161,,38,1.0, an inspector appointed under section 161 of that A

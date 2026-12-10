@@ -18,8 +18,10 @@ Heuristics (all reported, none silent):
 import argparse, bisect, glob, json, os, re, sys
 
 SEC_RE = re.compile(r"^\**\s*(\d{1,3})\s*([A-Z]{0,3})\s*\.\s*\**\s*(?:[-–—]\s*)?(.*)$")
+# OCR often reads the "(1)" after "N.-" as "41)", "l)" or "I)": "4.41) Subject to ..."
+OCR_SUB1 = re.compile(r"^(?:41|4l|4I|\(?[lI1])\)")
 # marginal note and section number share a line: "Length of 129.-(1) Any provision ..."
-MID_RE = re.compile(r"^(?P<pre>.{0,90}?)\b(\d{1,3})\s*([A-Z]{0,3})\s*\.\s*[-\u2013\u2014]\s*\(\s*1\s*\)(?P<rest>.*)$")
+MID_RE = re.compile(r"^(?P<pre>.{0,90}?)\b(\d{1,3})\s*([A-Z]{0,3})\s*[.,]\s*(?:[-\u2013\u2014]\s*)?\(\s*1\s*\)(?P<rest>.*)$")
 SUB_RE = re.compile(r"^\(\s*(\d{1,3}[A-Z]{0,2})\s*\)")
 SCHED_RE = re.compile(r"^#+\s*(?:THE\s+)?(?:FIRST\s+SCHEDULE|SCHEDULES?)\b", re.I)
 
@@ -76,7 +78,10 @@ def parse_act(path):
         t = lines[i].strip()
         m = SEC_RE.match(t)
         if m and (m.group(3) or lines[i].lstrip().startswith("**")):
-            cands.append((i, key_of(m.group(1), m.group(2)), m.group(3)))
+            rest_ = m.group(3)
+            if OCR_SUB1.match(rest_):
+                rest_ = "(1)" + OCR_SUB1.sub("", rest_, count=1)
+            cands.append((i, key_of(m.group(1), m.group(2)), rest_))
             continue
         m = MID_RE.match(t)
         if m:
@@ -129,6 +134,23 @@ def parse_act(path):
                     recovered.add((n_, ""))
                     have.add((n_, ""))
                     break
+    # Some converted files put a schedule heading mid-document and the remaining sections after it.
+    # Look past the cut only for numbers still missing below the last section found, and only for
+    # strict markers at the start of a line.
+    if end < n and chosen:
+        top_found = max(k[0] for _, k, _, _ in chosen)
+        for n_ in range(1, top_found):
+            if (n_, "") in have:
+                continue
+            pat = re.compile(r"^\**\s*" + str(n_) + r"\s*\.\s*(?:\*\*\s*)?(?:[-\u2013\u2014]\s*)?\(\s*1\s*\)")
+            pat2 = re.compile(r"^\*\*" + str(n_) + r"\.\*\*\s+\S")
+            for li in range(end, n):
+                t = lines[li].strip()
+                if pat.match(t) or pat2.match(t):
+                    chosen.append((li, (n_, ""), re.sub(r"^\**\s*\d+\s*\.\s*\**\s*[-\u2013\u2014]?\s*", "", t)[:80], 0))
+                    recovered.add((n_, ""))
+                    have.add((n_, ""))
+                    break
     chosen.sort()
     keep = lis_indices([k for _, k, _, _ in chosen])
     sections = []
@@ -136,7 +158,9 @@ def parse_act(path):
         # text runs to the next *candidate* line of any kind, so contents-list lines do not swallow it
         nxt = [ci for ci, _, _ in cands if ci > i]
         nxt += [ci for ci, _, _, _ in chosen if ci > i]
-        j = min(min(nxt) if nxt else end, end)
+        j = min(nxt) if nxt else (end if i < end else n)
+        if i < end:
+            j = min(j, end)
         body = "\n".join(lines[i:j])
         subs = sorted({m.group(1) for ln in lines[i:j] for m in [SUB_RE.match(ln.strip())] if m})
         if not subs:
@@ -148,8 +172,13 @@ def parse_act(path):
     body_keys = {s["key"] for s in sections}
     known = body_keys | set(contents_keys)
     nums = sorted({int(re.match(r"\d+", t).group()) for t in known})
-    top = nums[-1] if nums else 0
-    present = set(nums)
+    # A stray high number (OCR read "6.-(1)" as "236.-(1)") must not set the Act's last section:
+    # drop top values that sit far above the next one down.
+    sane = list(nums)
+    while len(sane) >= 3 and sane[-1] - sane[-2] > max(20, 0.25 * sane[-2]):
+        sane.pop()
+    top = sane[-1] if sane else 0
+    present = {x for x in nums if x <= top}
     missing = [x for x in range(1, top + 1) if x not in present]
     cand_counts = {}
     for _, k, _ in cands:

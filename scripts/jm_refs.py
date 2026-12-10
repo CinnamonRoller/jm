@@ -91,6 +91,8 @@ def main():
                         t = by_slug[target_slug]
                         tk = set(t["contents_keys"]) | {z["key"] for z in t["sections"]}
                         r["target_exists"] = key in tk
+                        # OCR often reads "(1)" / "(l)" as part of the number: "27 (1)" -> "271"
+                        r["ocr_variant"] = bool(key not in tk and (key == "0" or (len(key) > 1 and key[-1] in "1lI" and key[:-1] in tk)))
                         r["target_max"] = t["max_section"]
                         r["target_coverage"] = t["coverage"]
                         if key in tk and r["target_sub"] and key in {z["key"] for z in t["sections"]}:
