@@ -11,28 +11,37 @@ Retrieved: 2026-10-13.
 | Directory | What | Files |
 |---|---|---|
 | `constitution/` | The Jamaica (Constitution) Order in Council 1962 (the Constitution of Jamaica is its Second Schedule) | 1 |
-| `chapters/` | Revised statutes (`<slug>.md`, from the site's statute slug without the leading "the-") | 600 |
+| `chapters/` | Revised statutes (`<slug>.md`, from the site's statute slug without the leading "the-") | 668 |
 
-Total: **601 of the 669 statutes** listed under *Revised Laws of Jamaica*. The site does not expose chapter
+Total: **669 of the 669 statutes** listed under *Revised Laws of Jamaica*. The site does not expose chapter
 numbers, so file names are title slugs. Front matter: `title`, `identifier` (Act number, when given),
 `type`, `date` (operational date), `last_amended` (the site's "Last Amendment" date), `long_title`,
 `legal_areas`, `source` (statute page), `source_pdf`, `text_source`, `pages`, `retrieved`.
 
 ## Important caveat — OCR text
 
-Most PDFs on the site (584 of the converted files) are page scans carrying an **embedded OCR text layer
+Most PDFs on the site (584 of the files converted from a text layer) are page scans carrying an **embedded OCR text layer
 produced by the publisher** (Adobe Acrobat Paper Capture). That layer is used as-is — LawCodex performed
 no OCR — so the Markdown contains recognition errors (misread letters, stray characters, page-authority
 notes such as "[The inclusion of this page is authorized by L.N. …]" are removed where recognisable).
 Such files are marked in `text_source`. Mean dictionary-word ratio of the converted text is
 ~0.94 (minimum 0.79). Always check against the official PDF before relying on a passage.
 
+A further 68 statutes are pure image scans with no usable text layer. These were transcribed from page
+images by Claude Haiku (see the list below), not by the publisher's OCR. That text is **unverified**:
+accuracy was not measured, 41 passages are marked `[illegible]`, and tables are flattened. Such files say
+so in `text_source`.
+
 Marginal notes are rendered as *italic* lines before the paragraph they sit beside; section numbers in
 **bold**; tables are flattened to text.
 
-## Gaps (68 statutes — scanned PDFs without a usable text layer)
+## Model-transcribed statutes (68 — scanned PDFs without a usable text layer)
 
-No OCR was performed for these (pure image scans, or text layers with only stray characters):
+These had no text layer (pure image scans, or text layers with only stray characters). Their Markdown
+in `chapters/` was transcribed from 150 dpi page images of the official PDFs by Claude Haiku
+(`text_source` records this). Treat as candidates for human review, and check against the PDF. The text
+of the Banking Services Act printed pages 94-95, missing from the official PDF, is restored from the 2014
+FSC edition and marked `[RESTORED TEXT]`.
 
 - The Agricultural Loan Societies and Approved Organizations Act — <https://laws.moj.gov.jm/library/statute/the-agricultural-loan-societies-and-approved-organizations-act>
 - The Aquaculture, Inland and Marine Products And By-Products (Inspection and Licensing) Act — <https://laws.moj.gov.jm/library/statute/the-aquaculture-inland-and-marine-products-and-by-products-inspection-and-licensing-act>
